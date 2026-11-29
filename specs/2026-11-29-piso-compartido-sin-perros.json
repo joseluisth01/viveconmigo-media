@@ -1,0 +1,65 @@
+{
+  "cover": {
+    "kicker": "Opinión impopular",
+    "title": "Piso compartido *sin* perros",
+    "theme": "ink",
+    "size": 112
+  },
+  "music": "holiznacc0-pantheon",
+  "voice": { "voice": "es-ES-AlvaroNeural", "rate": "+18%" },
+  "scenes": [
+    {
+      "type": "hook", "theme": "rust", "dur": 2.4, "label": "Opinión impopular",
+      "lines": [
+        { "t": "Un piso compartido", "size": 96 },
+        { "t": "*no* es sitio", "size": 112, "pop": true },
+        { "t": "para un *perro*.", "size": 112 },
+        { "t": "¿Estás de acuerdo?", "sans": true, "size": 54 }
+      ],
+      "vo": [ { "t": "¿Tu nuevo compi llega con perro… y tú eres alérgico?", "pitch": "+11Hz", "rate": "+22%" } ]
+    },
+    {
+      "type": "quote", "theme": "cream", "dur": 2.8, "label": "Dueño de perro vs alérgico",
+      "title": "Si alguien es *alérgico*, el perro *no entra*.",
+      "size": 92,
+      "sub": "Aunque sea el perro más bueno del mundo.",
+      "vo": [
+        { "t": "Siempre te enteras tarde…", "pitch": "-2Hz", "rate": "+18%", "pause": 0.12 },
+        { "t": "¡con los ojos llorando y el contrato firmado!", "pitch": "-4Hz", "rate": "+20%" }
+      ]
+    },
+    {
+      "type": "poll", "theme": "ink", "dur": 3.2, "label": "A o B",
+      "title": "¿Quién tiene *razón*?",
+      "options": ["El perro se queda", "Piso sin mascotas"],
+      "foot": "Comenta A o B",
+      "vo": [
+        { "t": "Con Vive Conmigo lo sabes antes.", "pitch": "+8Hz", "rate": "+18%", "pause": 0.12 },
+        { "t": "Es la web de pisos compartidos donde conoces a tus compis antes de mudarte:", "pitch": "+2Hz", "rate": "+24%" }
+      ]
+    },
+    {
+      "type": "profile", "theme": "sand", "dur": 4.2,
+      "title": "Míralo *antes* de mudarte.",
+      "name": "Laura, 23", "tag": "Trabaja · madrugadora", "pct": 61,
+      "rows": [
+        { "good": false, "k": "A hablar:", "v": "tiene perro" },
+        { "good": true, "k": "Encajáis:", "v": "no fuma, piso tranquilo" }
+      ],
+      "vo": [
+        { "t": "si tienen mascotas, si fuman, si son de fiesta…", "pitch": "+4Hz", "rate": "+24%", "pause": 0.1 },
+        { "t": "y tu porcentaje de compatibilidad con cada uno.", "pitch": "-3Hz", "rate": "+18%" }
+      ]
+    },
+    {
+      "type": "cta", "theme": "olive", "dur": 3.0,
+      "title": "¿Equipo *perro* o equipo *alérgico*?",
+      "foot": "Mándaselo a tu compi del perro",
+      "size": 96,
+      "vo": [
+        { "t": "Busca tu habitación en vive conmigo punto es.", "pitch": "+3Hz", "rate": "+18%", "pause": 0.15 },
+        { "t": "¿Perro o alérgico? ¡Comenta!", "pitch": "+12Hz", "rate": "+20%" }
+      ]
+    }
+  ]
+}
