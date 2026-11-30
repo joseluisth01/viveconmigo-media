@@ -1,0 +1,171 @@
+{
+  "cover": {
+    "kicker": "POV",
+    "title": "¿Piso *mixto* o solo chicas / chicos?",
+    "theme": "olive",
+    "size": 104
+  },
+  "music": "holiznacc0-currents-we-used-to-know",
+  "voice": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "+18%"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "theme": "ink",
+      "dur": 2.6,
+      "label": "POV",
+      "lines": [
+        {
+          "t": "Te enteras",
+          "size": 104
+        },
+        {
+          "t": "*en la puerta*",
+          "size": 112,
+          "pop": true
+        },
+        {
+          "t": "de que el piso es mixto.",
+          "size": 84
+        },
+        {
+          "t": "¿Te quedas o te vas?",
+          "sans": true,
+          "size": 54
+        }
+      ],
+      "vo": [
+        {
+          "t": "¿Vas a ver una habitación… y ni sabes quién vive allí?",
+          "pitch": "+11Hz",
+          "rate": "+22%"
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "theme": "cream",
+      "dur": 4.6,
+      "label": "Visita al piso",
+      "msgs": [
+        {
+          "from": "them",
+          "t": "¿Te gusta la habitación?"
+        },
+        {
+          "from": "me",
+          "t": "Sí. ¿Y quién vive aquí?"
+        },
+        {
+          "from": "them",
+          "t": "Dos chicos y una chica 😊"
+        },
+        {
+          "from": "me",
+          "t": "Ah… vale 😅"
+        }
+      ],
+      "vo": [
+        {
+          "t": "Eso nunca viene en el anuncio…",
+          "pitch": "-2Hz",
+          "rate": "+18%",
+          "pause": 0.12
+        },
+        {
+          "t": "¡y te enteras cuando ya estás dentro!",
+          "pitch": "-4Hz",
+          "rate": "+20%"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "theme": "olive",
+      "dur": 3.0,
+      "label": "A o B",
+      "lines": [
+        {
+          "t": "¿Tú qué *prefieres*?",
+          "size": 96
+        },
+        {
+          "t": "A · Mixto, me da igual",
+          "sans": true,
+          "size": 58,
+          "wait": 0.5
+        },
+        {
+          "t": "B · Solo chicas o solo chicos",
+          "sans": true,
+          "size": 58,
+          "wait": 0.5
+        }
+      ],
+      "vo": [
+        {
+          "t": "Con Vive Conmigo lo ves antes.",
+          "pitch": "+8Hz",
+          "rate": "+18%",
+          "pause": 0.12
+        },
+        {
+          "t": "Es la web de pisos compartidos donde conoces a tus futuros compis:",
+          "pitch": "+2Hz",
+          "rate": "+24%"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "theme": "sand",
+      "dur": 4.0,
+      "label": "En Vive Conmigo",
+      "title": "ves quién vive en el piso *antes* de ir.",
+      "chips": [
+        "Chicos, chicas o mixto",
+        "Edad",
+        "Estudia o trabaja",
+        "Fuma o no",
+        "Horarios"
+      ],
+      "foot": "+ tu % de compatibilidad.",
+      "vo": [
+        {
+          "t": "chicos o chicas, si estudian o trabajan, si fuman…",
+          "pitch": "+4Hz",
+          "rate": "+24%",
+          "pause": 0.1
+        },
+        {
+          "t": "y tu porcentaje de compatibilidad.",
+          "pitch": "-3Hz",
+          "rate": "+18%"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "theme": "rust",
+      "dur": 3.0,
+      "title": "¿Mixto o *mismo género*?",
+      "foot": "Comenta A o B · mándaselo a tu compi",
+      "size": 100,
+      "vo": [
+        {
+          "t": "Entra en vive conmigo punto es.",
+          "pitch": "+3Hz",
+          "rate": "+18%",
+          "pause": 0.15
+        },
+        {
+          "t": "¿Mixto o no? ¡Comenta!",
+          "pitch": "+12Hz",
+          "rate": "+20%"
+        }
+      ]
+    }
+  ]
+}

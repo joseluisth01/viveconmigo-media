@@ -15,7 +15,14 @@ except ImportError:
 
 CA = '/root/.ccr/ca-bundle.crt'
 if os.path.exists(CA):  # proxy de la sesión en la nube
-    comm._SSL_CTX = ssl.create_default_context(cafile=CA)
+    _ctx = ssl.create_default_context(cafile=CA)
+    comm._SSL_CTX = _ctx
+    comm.SSL_CTX = _ctx  # edge-tts >= 7.x lo importa de edge_tts.network
+    try:
+        import edge_tts.network as _net
+        _net.SSL_CTX = _ctx
+    except ImportError:
+        pass
 
 
 def ff(*a):
