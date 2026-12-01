@@ -1,0 +1,80 @@
+{
+  "cover": {
+    "kicker": "A o B",
+    "title": "¿Madrugador o *noctámbulo*?",
+    "theme": "ink",
+    "size": 104
+  },
+  "music": "loyalty-frea-hug-convoy",
+  "voice": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "+18%"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "theme": "terra",
+      "dur": 2.6,
+      "label": "Mismo piso, dos relojes",
+      "lines": [
+        { "t": "Tu despertador:", "size": 92 },
+        { "t": "*6:30*", "size": 150, "pop": true },
+        { "t": "El de tu compi:", "size": 92, "wait": 0.3 },
+        { "t": "*nunca*", "size": 150, "pop": true }
+      ],
+      "vo": [
+        { "t": "¿Tú te levantas a las seis… y tu compi se acuesta a las cuatro?", "pitch": "+11Hz", "rate": "+22%" }
+      ]
+    },
+    {
+      "type": "versus",
+      "theme": "cream",
+      "dur": 4.2,
+      "title": "Lo que oye *cada uno*",
+      "left": { "label": "A las 7:00", "items": ["Ducha", "Cafetera", "Persiana arriba"] },
+      "right": { "label": "A las 3:00", "items": ["Llaves", "Cena a deshoras", "Serie sin cascos"] },
+      "vo": [
+        { "t": "Nadie lo pregunta en la visita…", "pitch": "-2Hz", "rate": "+18%", "pause": 0.12 },
+        { "t": "¡y lo descubres la primera noche!", "pitch": "-4Hz", "rate": "+20%" }
+      ]
+    },
+    {
+      "type": "poll",
+      "theme": "sand",
+      "dur": 4.0,
+      "label": "¿Quién se adapta?",
+      "title": "En el piso *manda*…",
+      "options": ["El horario del que madruga", "El del que trasnocha"],
+      "foot": "Comenta A o B",
+      "vo": [
+        { "t": "Con Vive Conmigo lo sabes antes.", "pitch": "+8Hz", "rate": "+18%", "pause": 0.12 },
+        { "t": "Es la web de pisos compartidos donde ves los horarios de la gente del piso,", "pitch": "+2Hz", "rate": "+24%" }
+      ]
+    },
+    {
+      "type": "chips",
+      "theme": "olive",
+      "dur": 3.6,
+      "label": "En Vive Conmigo",
+      "title": "mira cómo vive el piso *antes* de mudarte.",
+      "chips": ["Horarios", "Ruido", "Fiestas", "Estudia o trabaja", "Limpieza"],
+      "foot": "+ tu % de compatibilidad.",
+      "vo": [
+        { "t": "si estudian o trabajan, si son de fiesta…", "pitch": "+4Hz", "rate": "+24%", "pause": 0.1 },
+        { "t": "y tu compatibilidad con cada uno.", "pitch": "-3Hz", "rate": "+18%" }
+      ]
+    },
+    {
+      "type": "cta",
+      "theme": "rust",
+      "dur": 3.0,
+      "title": "¿Equipo *6:30* o equipo *4:00*?",
+      "foot": "Comenta · etiqueta a tu compi noctámbulo",
+      "size": 96,
+      "vo": [
+        { "t": "Busca tu habitación en vive conmigo punto es.", "pitch": "+3Hz", "rate": "+18%", "pause": 0.15 },
+        { "t": "¿Madrugador o noctámbulo? ¡Comenta!", "pitch": "+12Hz", "rate": "+20%" }
+      ]
+    }
+  ]
+}
