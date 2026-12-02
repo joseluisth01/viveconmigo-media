@@ -1,0 +1,86 @@
+{
+  "cover": {
+    "kicker": "¿Cuál eres tú?",
+    "title": "Platos sucios: ¿*cuánto* aguantan?",
+    "theme": "sand",
+    "size": 104
+  },
+  "music": "loyalty-frea-roller-fever",
+  "voice": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "+18%"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "theme": "ink",
+      "dur": 3.2,
+      "label": "Tipos de compi · limpieza",
+      "lines": [
+        { "t": "¿Cuánto tiempo", "size": 108 },
+        { "t": "puede estar un", "size": 108 },
+        { "t": "plato *sucio*", "size": 124, "pop": true },
+        { "t": "en el fregadero?", "size": 96 },
+        { "t": "Elige: 1, 2 o 3.", "sans": true, "size": 52 }
+      ],
+      "vo": [
+        { "t": "¿Tu compi deja los platos en el fregadero… días y días?", "pitch": "+11Hz", "rate": "+22%" }
+      ]
+    },
+    {
+      "type": "item",
+      "theme": "cream",
+      "dur": 2.3,
+      "title": "*Al momento*",
+      "sub": "Friega antes de sentarse en el sofá.",
+      "vo": [
+        { "t": "Nadie lo pregunta antes de mudarse…", "pitch": "-2Hz", "rate": "+18%" }
+      ]
+    },
+    {
+      "type": "item",
+      "theme": "cream",
+      "dur": 2.3,
+      "title": "*Antes de dormir*",
+      "sub": "Se acumulan, pero esa noche caen.",
+      "vo": [
+        { "t": "¡y acaba siendo la primera bronca del piso!", "pitch": "-4Hz", "rate": "+20%" }
+      ]
+    },
+    {
+      "type": "item",
+      "theme": "cream",
+      "dur": 2.3,
+      "title": "«Están en *remojo*»",
+      "sub": "Desde el martes. Hoy es viernes.",
+      "vo": [
+        { "t": "Con Vive Conmigo lo sabes antes.", "pitch": "+8Hz", "rate": "+18%" }
+      ]
+    },
+    {
+      "type": "chips",
+      "theme": "olive",
+      "dur": 3.8,
+      "label": "En Vive Conmigo",
+      "title": "conoce a la gente del piso *antes* de mudarte.",
+      "chips": ["Limpieza", "Turnos", "Horarios", "Tabaco", "Fiestas"],
+      "foot": "+ tu % de compatibilidad.",
+      "vo": [
+        { "t": "Es la web de pisos compartidos donde ves cómo limpian, si fuman, sus horarios…", "pitch": "+3Hz", "rate": "+24%", "pause": 0.12 },
+        { "t": "y tu compatibilidad con cada uno.", "pitch": "-3Hz", "rate": "+18%" }
+      ]
+    },
+    {
+      "type": "cta",
+      "theme": "rust",
+      "dur": 3.0,
+      "title": "¿Eres el *1*, el *2* o el *3*?",
+      "foot": "Comenta · mándaselo a tu compi del 3",
+      "size": 100,
+      "vo": [
+        { "t": "Entra en vive conmigo punto es.", "pitch": "+3Hz", "rate": "+18%", "pause": 0.15 },
+        { "t": "¿Uno, dos o tres? ¡Comenta!", "pitch": "+12Hz", "rate": "+20%" }
+      ]
+    }
+  ]
+}
