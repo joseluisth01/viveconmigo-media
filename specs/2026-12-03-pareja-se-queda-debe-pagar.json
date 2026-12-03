@@ -1,0 +1,83 @@
+{
+  "cover": {
+    "kicker": "A o B",
+    "title": "Tu pareja duerme aquí: ¿*paga* o no?",
+    "theme": "terra",
+    "size": 104
+  },
+  "music": "loyalty-frea-let-s-be-serious-a-second",
+  "voice": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "+18%"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "theme": "terra",
+      "dur": 2.8,
+      "label": "Nadie habla de esto",
+      "lines": [
+        { "t": "Vives con 2.", "size": 108 },
+        { "t": "Desayunáis *3*.", "size": 124, "pop": true },
+        { "t": "Todos los días.", "size": 92 },
+        { "t": "¿Debe pagar la pareja?", "sans": true, "size": 54 }
+      ],
+      "vo": [
+        { "t": "¿La pareja de tu compi ya vive en tu piso… sin pagar?", "pitch": "+11Hz", "rate": "+22%" }
+      ]
+    },
+    {
+      "type": "chat",
+      "theme": "cream",
+      "dur": 4.6,
+      "label": "Grupo del piso",
+      "msgs": [
+        { "from": "me", "t": "¿Hoy también se queda Dani?" },
+        { "from": "them", "t": "Sí, solo a dormir 😊" },
+        { "from": "me", "t": "Lleva así desde octubre…" },
+        { "from": "them", "t": "Es mi cuarto, ¿no?" }
+      ],
+      "vo": [
+        { "t": "Esto nunca sale en la visita…", "pitch": "-2Hz", "rate": "+18%", "pause": 0.12 },
+        { "t": "¡y luego es la bronca del mes!", "pitch": "-4Hz", "rate": "+20%" }
+      ]
+    },
+    {
+      "type": "poll",
+      "theme": "ink",
+      "dur": 3.6,
+      "label": "¿Quién tiene razón?",
+      "title": "Si se queda casi todas las noches…",
+      "options": ["Que pague su parte", "Es su cuarto, no paga"],
+      "foot": "Comenta A o B",
+      "vo": [
+        { "t": "En Vive Conmigo lo hablas antes.", "pitch": "+8Hz", "rate": "+18%" }
+      ]
+    },
+    {
+      "type": "chips",
+      "theme": "olive",
+      "dur": 4.0,
+      "label": "En Vive Conmigo",
+      "title": "ves cómo es la gente del piso *antes* de mudarte.",
+      "chips": ["Visitas", "Parejas", "Fiestas", "Horarios", "Limpieza"],
+      "foot": "+ tu % de compatibilidad.",
+      "vo": [
+        { "t": "Es la web de pisos compartidos donde conoces a tus compis antes: si traen visitas, si son de fiesta, sus horarios…", "pitch": "+3Hz", "rate": "+24%", "pause": 0.12 },
+        { "t": "y cuánto encajas con cada uno.", "pitch": "-3Hz", "rate": "+18%" }
+      ]
+    },
+    {
+      "type": "cta",
+      "theme": "rust",
+      "dur": 3.0,
+      "title": "¿*A* o *B*? Tú decides.",
+      "foot": "Comenta · mándaselo a tu compi (y a Dani)",
+      "size": 100,
+      "vo": [
+        { "t": "Búscalo en vive conmigo punto es.", "pitch": "+3Hz", "rate": "+18%", "pause": 0.15 },
+        { "t": "¿Paga o no paga? ¡Comenta!", "pitch": "+12Hz", "rate": "+20%" }
+      ]
+    }
+  ]
+}
