@@ -50,7 +50,7 @@ def summary(obj):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["channels", "post", "delete"])
+    ap.add_argument("cmd", choices=["channels", "post", "delete", "status"])
     ap.add_argument("--service", default="instagram")
     ap.add_argument("--text", default="")
     ap.add_argument("--due")
@@ -60,6 +60,9 @@ def main():
     a = ap.parse_args()
     if a.cmd == "channels":
         summary({"channels": channels()}); return
+    if a.cmd == "status":
+        d = gql('query { post(input: { id: %s }) { id status dueAt sentAt externalLink error { message } } }' % json.dumps(a.id))
+        summary(d["post"]); return
     if a.cmd == "delete":
         d = gql('mutation { deletePost(input: { id: %s }) { __typename ... on DeletePostSuccess { id } ... on MutationError { message } } }' % json.dumps(a.id))
         summary(d["deletePost"]); return
