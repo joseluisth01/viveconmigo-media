@@ -1,0 +1,157 @@
+{
+  "cover": {
+    "kicker": "Lo que nadie pregunta",
+    "title": "¿Tu piso es de *fiesta* o de dormir?",
+    "theme": "rust",
+    "size": 100
+  },
+  "music": "loyalty-frea-last-energy-for-the-day",
+  "voice": {
+    "voice": "es-ES-AlvaroNeural",
+    "rate": "+18%"
+  },
+  "scenes": [
+    {
+      "type": "hook",
+      "theme": "sand",
+      "dur": 2.6,
+      "label": "Viernes, 23:00",
+      "lines": [
+        {
+          "t": "Tu compi:",
+          "size": 84,
+          "sans": true
+        },
+        {
+          "t": "«Vienen *15* a casa».",
+          "size": 112,
+          "pop": true
+        },
+        {
+          "t": "Tú entras a las 8.",
+          "size": 84
+        }
+      ],
+      "vo": [
+        {
+          "t": "¿Fiesta en casa un viernes… y tú madrugas mañana?",
+          "pitch": "+11Hz",
+          "rate": "+22%"
+        }
+      ]
+    },
+    {
+      "type": "versus",
+      "theme": "cream",
+      "dur": 4.0,
+      "title": "Al ver un *piso*",
+      "left": {
+        "label": "Lo que preguntas",
+        "items": [
+          "¿Fianza?",
+          "¿Hay wifi?",
+          "¿Entra luz?"
+        ]
+      },
+      "right": {
+        "label": "Lo que importa",
+        "items": [
+          "¿Hacéis fiestas?",
+          "¿Cada cuánto?",
+          "¿Hasta qué hora?"
+        ]
+      },
+      "vo": [
+        {
+          "t": "Preguntas por el wifi…",
+          "pitch": "-1Hz",
+          "rate": "+18%",
+          "pause": 0.12
+        },
+        {
+          "t": "¡y las fiestas las descubres a las tres de la mañana!",
+          "pitch": "-4Hz",
+          "rate": "+22%"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "theme": "ink",
+      "dur": 2.8,
+      "label": "Fiestas en casa",
+      "lines": [
+        {
+          "t": "¿De qué *bando* eres?",
+          "size": 96
+        },
+        {
+          "t": "A · Fiesta los findes, normal",
+          "sans": true,
+          "size": 56
+        },
+        {
+          "t": "B · Piso tranquilo, siempre",
+          "sans": true,
+          "size": 56
+        }
+      ],
+      "vo": [
+        {
+          "t": "Con Vive Conmigo lo sabes antes.",
+          "pitch": "+7Hz",
+          "rate": "+18%"
+        }
+      ]
+    },
+    {
+      "type": "chips",
+      "theme": "olive",
+      "dur": 4.0,
+      "label": "En Vive Conmigo",
+      "title": "sabes cómo vive el piso *antes* de entrar.",
+      "chips": [
+        "Fiestas",
+        "Ruido",
+        "Horarios",
+        "Estudia o trabaja",
+        "Tabaco"
+      ],
+      "foot": "+ tu % de compatibilidad.",
+      "vo": [
+        {
+          "t": "Es la web de pisos compartidos donde ves si el piso es de fiesta, sus horarios, si estudian o trabajan…",
+          "pitch": "+3Hz",
+          "rate": "+24%",
+          "pause": 0.1
+        },
+        {
+          "t": "y cuánto encajas con cada uno.",
+          "pitch": "-3Hz",
+          "rate": "+20%"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "theme": "rust",
+      "dur": 2.8,
+      "title": "¿Piso de *fiesta* o de *dormir*?",
+      "foot": "Comenta A o B · mándaselo a tu compi fiestero",
+      "size": 96,
+      "vo": [
+        {
+          "t": "Entra en vive conmigo punto es.",
+          "pitch": "+3Hz",
+          "rate": "+18%",
+          "pause": 0.15
+        },
+        {
+          "t": "¿Fiesta o descanso? ¡Comenta!",
+          "pitch": "+12Hz",
+          "rate": "+20%"
+        }
+      ]
+    }
+  ]
+}
