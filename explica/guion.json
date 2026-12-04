@@ -1,0 +1,15 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+12%",
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "Te vas a vivir a un piso compartido…", "rate": "+10%"}, {"t": "y no tienes ni idea de con quién.", "rate": "+14%", "pause": 0.12}]},
+    {"id": "problema", "vo": [{"t": "Puede que fume dentro.", "pause": 0.2}, {"t": "Que monte fiesta un martes a las tres de la mañana.", "pause": 0.2}, {"t": "O que su pareja acabe viviendo allí sin pagar.", "rate": "+14%"}]},
+    {"id": "marca", "vo": [{"t": "Para eso existe Viveconmigo.", "rate": "+8%", "pause": 0.25}, {"t": "Aquí eliges piso por la gente que vive en él."}]},
+    {"id": "perfil", "vo": [{"t": "Primero, creas tu perfil de convivencia:", "pause": 0.15}, {"t": "si fumas, a qué hora te levantas, si estudias o trabajas, y si tienes mascota.", "rate": "+16%"}]},
+    {"id": "buscar", "vo": [{"t": "Luego buscas en tu ciudad.", "pause": 0.15}, {"t": "Y en cada piso ves quién vive ya, y cuánto encajas con cada uno.", "rate": "+14%"}]},
+    {"id": "match", "vo": [{"t": "Lucía: noventa y dos por ciento.", "rate": "+6%", "pause": 0.2}, {"t": "Enfermera, madruga y no fuma.", "pause": 0.15}, {"t": "Como tú.", "rate": "+0%"}]},
+    {"id": "grupos", "vo": [{"t": "Los que fuman, con los que fuman.", "pause": 0.15}, {"t": "Los estudiantes, con estudiantes.", "pause": 0.15}, {"t": "Y los fiesteros…", "pause": 0.1}, {"t": "con los fiesteros.", "rate": "+6%"}]},
+    {"id": "chat", "vo": [{"t": "Hablas con ellos antes de ir a verlo.", "pause": 0.2}, {"t": "Y te mudas sabiendo con quién vas a vivir."}]},
+    {"id": "cta", "vo": [{"t": "Viveconmigo. Es gratis.", "rate": "+6%", "pause": 0.2}, {"t": "No busques solo un piso. Busca a los tuyos.", "rate": "+4%"}]}
+  ]
+}
