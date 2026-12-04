@@ -226,6 +226,10 @@ Si la acción falla, NO reintentes más de una vez; avisa a José con el error.
 1-2 frases con pregunta o reto para comentarios + "Link en el perfil." + 4-6 hashtags
 (#pisocompartido #compañerosdepiso #buscopiso #estudiantes #universidad + uno del tema).
 Comprueba antes con curl que el mp4 y el -cover.jpg de jsDelivr (con el SHA del commit) devuelven 200.
+**Límite de jsDelivr: 50 MB por paquete (el árbol entero del repo en ese commit).** Si devuelve 403 «Package size exceeded»,
+quita del árbol (`git rm`) los .mp4 de `videos/` ya publicados hace más de una semana (siguen en el historial y sus
+enlaces fijados a su commit siguen funcionando), haz commit + push y usa el SHA nuevo. Comprueba el tamaño con
+`git ls-tree -r -l HEAD | awk '{s+=$4} END {print s/1048576}'` (que quede por debajo de ~45).
 
 ## Registro
 Añadir una línea a `LOG.md` por vídeo: fecha de publicación · formato · gancho · hora · URL.
