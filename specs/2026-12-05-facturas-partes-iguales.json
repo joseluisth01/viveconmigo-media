@@ -1,0 +1,66 @@
+{
+  "cover": {
+    "kicker": "Opinión impopular",
+    "title": "Las facturas *no* se pagan a partes iguales",
+    "theme": "ink",
+    "size": 96
+  },
+  "music": "holiznacc0-re-adusjtment",
+  "voice": { "voice": "es-ES-AlvaroNeural", "rate": "+18%" },
+  "scenes": [
+    {
+      "type": "hook", "theme": "terra", "dur": 2.6,
+      "label": "Opinión impopular",
+      "lines": [
+        { "t": "Las facturas", "size": 92, "sans": true },
+        { "t": "*NO* se pagan", "size": 118, "pop": true },
+        { "t": "a partes iguales.", "size": 92 }
+      ],
+      "vo": [
+        { "t": "¿Pagas la misma luz que tu compi… que está en casa todo el día?", "pitch": "+11Hz", "rate": "+22%" }
+      ]
+    },
+    {
+      "type": "quote", "theme": "ink", "dur": 3.0,
+      "label": "Facturas del piso",
+      "title": "Si estás en casa todo el día, pagas *más*.",
+      "sub": "El que solo viene a dormir, menos.",
+      "vo": [
+        { "t": "Este tema rompe pisos…", "pitch": "-2Hz", "rate": "+18%", "pause": 0.12 },
+        { "t": "¡y nadie lo habla antes de mudarse!", "pitch": "-4Hz", "rate": "+22%" }
+      ]
+    },
+    {
+      "type": "poll", "theme": "cream", "dur": 3.4,
+      "label": "Reparto de gastos",
+      "title": "¿Cómo se pagan las *facturas*?",
+      "options": ["A partes iguales", "Según quién gasta"],
+      "foot": "Comenta A o B",
+      "vo": [
+        { "t": "Con Vive Conmigo lo sabes antes.", "pitch": "+7Hz", "rate": "+18%", "pause": 0.12 },
+        { "t": "Conoces a la gente del piso antes de entrar:", "pitch": "+3Hz", "rate": "+22%" }
+      ]
+    },
+    {
+      "type": "chips", "theme": "olive", "dur": 4.0,
+      "label": "En Vive Conmigo",
+      "title": "ves cómo vive el piso *antes* de mudarte.",
+      "chips": ["Estudia o trabaja", "Teletrabajo", "Horarios", "Limpieza", "Tabaco"],
+      "foot": "+ tu % de compatibilidad.",
+      "vo": [
+        { "t": "si estudian o teletrabajan, sus horarios, cómo limpian…", "pitch": "+3Hz", "rate": "+24%", "pause": 0.1 },
+        { "t": "y tu compatibilidad con cada uno.", "pitch": "-3Hz", "rate": "+20%" }
+      ]
+    },
+    {
+      "type": "cta", "theme": "sand", "dur": 2.8,
+      "title": "¿A partes iguales o *según gasto*?",
+      "foot": "Comenta A o B · mándaselo a tu compi",
+      "size": 96,
+      "vo": [
+        { "t": "Busca tu habitación en vive conmigo punto es.", "pitch": "+3Hz", "rate": "+18%", "pause": 0.15 },
+        { "t": "¿Equipo A o equipo B? ¡Comenta!", "pitch": "+12Hz", "rate": "+20%" }
+      ]
+    }
+  ]
+}
