@@ -3,8 +3,8 @@
 Desde el 06/12/2026 **todos los vídeos diarios se hacen con este motor**: personajes ilustrados, la mascota (la casita del logo),
 fondos de piso, efectos, subtítulos karaoke palabra a palabra, voz en off, música y efectos de sonido.
 José no quiere más vídeos de tarjetas de texto (el `engine.html` de la raíz queda solo como archivo).
-Referencia de calidad: `videos/que-es-viveconmigo.*` (el que le encantó, 04/12) y `videos/demo-perro-vs-alergica.*`
-(ejemplo de vídeo diario hecho solo con escenas listas).
+Referencia de calidad: `videos/que-es-viveconmigo.*` (el que le encantó, 04/12), `videos/demo-perro-vs-alergica.*`
+(rivalidad hecha solo con escenas listas) y `videos/demo-misma-carrera.*` (caso concreto con el filtro de carrera).
 
 ## Cómo se hace uno (desde la raíz del repo)
 
@@ -60,6 +60,9 @@ desde esa palabra), `noCaps`.
 - **`F.versus({left, right, fx})`** — pantalla partida A vs B. `left/right: {who, label, sub, icon, prop, pose, hat, mood, bg, at}`.
 - **`F.phone({title, sub, who, rows})`** — el perfil de convivencia en el móvil.
   `rows: [{ic, label, opts:['Sí','No'], sel:1, at, pick}]` (máx. 4; `pick` = cuando el dedo elige).
+- **`F.filters({title, sub, groups, count})`** — los filtros de "Buscar piso" en el móvil: el dedo marca chips y baja el número de pisos.
+  `groups: [{t:'COMPAÑEROS QUE ESTUDIAN', opts:[...], sel:[1], at, pick, dark}]` (máx. 3 grupos; `dark: true` para los de
+  "Afinidad con los compañeros"), `count: {from: 9, to: 3, at}`. **Solo filtros y opciones que existen de verdad (lista de abajo).**
 - **`F.search({city, typeFrom, typeTo, cardsAt, pctAt, flats})`** — buscador + tarjetas de pisos con la gente que vive y su %.
   `flats: [{name, price, tags:['Sin mascotas'], ppl:[[LUCIA, 91], [MARTA, 84]]}]` (máx. 3). No pongas nunca nombres de ciudad.
 - **`F.match({a, aName, b, pct, at, aChip, chips, together})`** — anillo de compatibilidad entre dos personas;
@@ -67,6 +70,25 @@ desde esa palabra), `noCaps`.
 - **`F.brand({mascotAt, buildingAt, facesAt})`** — la mascota aparece y se convierte en un edificio con gente en las ventanas.
 - **`F.poll({question, a:{label,icon,at}, b:{...}, commentAt, comment})`** — "¿De qué bando eres?" con dos botones (para comentarios).
 - **`F.cta({lines:[{text, at, italic}], gratis, urlAt})`** — cierre con la mascota saludando, frases y "vive-conmigo.es".
+
+### Filtros REALES de vive-conmigo.es/buscar (no inventes otros)
+- PRECIO MENSUAL (€): mín–máx · Hasta 300€ · Hasta 500€ · Hasta 700€ · +500€
+- GASTOS: Gastos incluidos en el precio
+- HABITACIONES DISPONIBLES: 1 · 2 · 3+   ·   TAMAÑO DEL PISO (HABITACIONES TOTALES): 2 hab · 3 hab · 4 hab · 5+
+- ESTANCIA MÍNIMA: 1 mes · 3 meses · 6 meses · 1 año
+- CON QUIÉN SE COMPARTE: Me da igual · Chicas (incluye mixtos) · Solo chicas · Chicos (incluye mixtos) · Solo chicos
+- FUMAR EN EL PISO: Cualquiera · No fumadores · Solo fuera · Permitido dentro · Solo vapear
+- MASCOTAS: Solo pet-friendly
+- SERVICIOS Y EXTRAS: WiFi, Balcón, Terraza, Jardín, Aire acondicionado, Calefacción, Lavadora, Lavavajillas, Secadora, Amueblado, Ascensor,
+  Parking, Trastero, Piscina, Gimnasio, Portero, TV en común, Fibra óptica
+- Bloque **"Afinidad con los compañeros"** ("Busca por las personas, no por las paredes."):
+  COINCIDENCIAS RÁPIDAS: Mismos estudios que yo (si tienes perfil) · COMPAÑEROS QUE ESTUDIAN: Ingeniería, Medicina, Derecho, Diseño,
+  Arquitectura, Empresariales · OCUPACIÓN: Cualquiera · Estudiante · Trabajador · EDAD DE LOS COMPAÑEROS: desde–hasta ·
+  IDIOMAS DE LOS COMPAÑEROS: Español, Inglés, Francés, Alemán, Italiano, Portugués, Catalán · INTERESES DE LOS COMPAÑEROS: Gym / fitness,
+  Running, Yoga / pilates, Cocina, Lectura, Cine y series, Música, Viajes, Videojuegos, Arte / creatividad, Naturaleza, Fotografía,
+  Mascotas, Tecnología, Salir de fiesta, Meditación
+- ORDENAR: Destacados primero · Precio: más barato · Precio: más caro · Más recientes · Más compatibles
+Si dudas de si algo existe, mira https://vive-conmigo.es/buscar con curl antes de usarlo.
 
 ### Reparto (`with_(LUCIA, {...})` para cambiar algo)
 `TU` (protagonista, pelo largo castaño, camiseta terracota), `LUCIA` (moño, sanitaria), `ALVARO` (pelo corto, mostaza),
@@ -92,5 +114,7 @@ Si ninguna escena lista encaja, escribe una: `{id, sfx:[{at, k:'pop'|'whoosh'|'d
   C) `versus` de entrada → un `stage` por bando → `phone` → `poll` → `cta`
   D) "Tipos de compi": 3 `stage` muy rápidos (uno por tipo) → `poll` ("¿cuál eres?") → `cta`
   E) Útil/producto: `brand` → `phone` → `search` → `match` → `cta`
+  F) **Caso concreto** (un perfil, un filtro): para quién es (`stage` con `title`) → por qué mola (`stage`) → `filters` marcando ESE filtro
+     → `search` con los pisos que salen → `cta` con pregunta. Ejemplo: `videos/demo-misma-carrera.*`.
 - La voz no lee la pantalla: vende la web (ver PLAYBOOK, sección "Voz en off"). La pantalla cuenta la historia.
 - Nada de ciudades, cifras inventadas, testimonios ni datos falsos. Los % de compatibilidad son ilustrativos (personajes de ejemplo).

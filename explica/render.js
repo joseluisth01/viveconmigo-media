@@ -84,6 +84,7 @@ S.save(sys.argv[1],quality=85)`, sheet, ...files]);
   execFileSync('python3', [path.join(D, 'mix.py'), path.join(tmp, 'plan.json'), tmp], { stdio: 'inherit' });
   const music = opt('--music') || guion.music || 'loyalty-frea-go-to-the-picnic';
   const mfile = path.join(ROOT, 'assets/music', music + '.mp3');
+  if (!fs.existsSync(mfile)) { console.log(`ERROR: no existe la música "${music}" (usa un id de assets/music/catalog.json)`); await browser.close(); process.exit(1); }
   const total = Math.round(info.dur * fps);
   const fo = (info.dur - 1.6).toFixed(2);
   const out = path.join(ROOT, 'videos', slug + '.mp4');
@@ -101,15 +102,17 @@ S.save(sys.argv[1],quality=85)`, sheet, ...files]);
     '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '23', '-pix_fmt', 'yuv420p',
     '-c:a', 'aac', '-b:a', '160k', '-t', (total / fps).toFixed(3), '-movflags', '+faststart', part,
   ], { stdio: ['pipe', 'inherit', 'inherit'] });
+  let ffDone = false; ff.on('close', () => { ffDone = true; });
   const t0 = Date.now();
   for (let i = 0; i < total; i++) {
+    if (ffDone) { console.log('ERROR: ffmpeg se ha parado antes de tiempo (mira el mensaje de arriba)'); process.exit(1); }
     await page.evaluate((x) => window.render(x), i / fps);
     const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
-    if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
+    if (!ff.stdin.write(buf)) await new Promise((r) => { ff.stdin.once('drain', r); ff.once('close', r); });
     if (i % 300 === 0) console.log(`fotograma ${i}/${total} (${((Date.now() - t0) / 1000).toFixed(0)} s)`);
   }
   ff.stdin.end();
-  const code = await new Promise((r) => ff.on('close', r));
+  const code = ffDone ? ff.exitCode : await new Promise((r) => ff.on('close', r));
   if (code !== 0) { console.log('ffmpeg falló', code); process.exit(1); }
   fs.renameSync(part, out);
   // portada: se dibuja el fotograma de guion.cover_ms con los ojos abiertos (sin parpadeo)

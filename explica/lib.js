@@ -378,6 +378,49 @@ F.phone = (o) => base(o, (t, x) => {
   return s;
 }, (o.rows || []).map((r, i) => ({ at: r.pick != null ? r.pick : (r.at != null ? r.at : .8 + i * .5), off: r.pick != null ? 0 : .45, k: 'tap' })));
 
+// Filtros REALES de la página "Buscar piso" en el móvil: se marcan chips y baja el número de pisos.
+// {title, sub, groups:[{t:'COMPAÑEROS QUE ESTUDIAN', opts:[...], sel:[índices], at, pick, dark}], count:{from:9, to:3, at}}
+// Usa SOLO filtros que existen en la web (lista en GUIA.md).
+F.filters = (o) => base(o, (t, x) => {
+  let s = BG.color(t, o.bgColor || '#EDE4D3', C.sage, C.rose);
+  const py = lerp(1900, 150, eo(P(t, 0, .5)));
+  let ph = `<rect x="-350" y="0" width="700" height="1260" rx="84" fill="${C.ink}"/><rect x="-326" y="24" width="652" height="1212" rx="64" fill="${C.bg}"/><rect x="-80" y="44" width="160" height="34" rx="17" fill="${C.ink}"/>`;
+  ph += `<text x="-280" y="170" font-family="Nunito" font-weight="900" font-size="60" fill="${C.ink}">${o.title || 'Filtros'}</text>`;
+  if (o.sub !== '') ph += `<text x="-280" y="225" font-family="Fraunces" font-style="italic" font-size="31" fill="${C.ter}">${o.sub || 'Busca por las personas, no por las paredes.'}</text>`;
+  let gy = 300, tap = null;
+  (o.groups || []).forEach((g, gi) => {
+    const at = x.at(g.at != null ? g.at : .5 + gi * .6), pick = g.pick != null ? x.at(g.pick) : at + .5;
+    const k = eo(P(t, at - .1, at + .3));
+    const fs = 36, maxW = 570;
+    // reparte los chips en filas
+    let cx = 0, cy = 0; const pos = [];
+    g.opts.forEach((op) => { const w = op.length * 20 + 50; if (cx + w > maxW) { cx = 0; cy += 76; } pos.push([cx, cy, w]); cx += w + 12; });
+    const h = 70 + cy + 66;
+    if (k > 0) {
+      let gg = `<rect x="-300" y="-16" width="600" height="${h + 14}" rx="28" fill="${g.dark ? C.ink : '#fff'}"/><text x="-276" y="32" font-family="Inter" font-weight="600" font-size="25" letter-spacing="2.5" fill="${g.dark ? '#CFC6B8' : C.soft}">${g.t}</text>`;
+      g.opts.forEach((op, j) => {
+        const sel = (g.sel || []).includes(j) && t >= pick, [px, pyy, w] = pos[j];
+        const bx = -276 + px, by = 56 + pyy;
+        const fill = sel ? (g.dark ? C.rose : C.ink) : (g.dark ? 'none' : C.bg2), st = g.dark ? (sel ? C.rose : C.soft) : (sel ? C.ink : C.line), fc = sel ? (g.dark ? C.ink : '#fff') : (g.dark ? C.bg : C.ink);
+        const sk = sel ? Math.min(1.12, pop(t, pick, .3)) : 1;
+        gg += `<g ${T(bx + w / 2, by + 30, sk)}><rect x="${-w / 2}" y="-30" width="${w}" height="60" rx="30" fill="${fill}" stroke="${st}" stroke-width="3"/><text y="12" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="${fs}" fill="${fc}">${op}</text></g>`;
+        if ((g.sel || []).includes(j) && t > pick - .35 && t < pick + .35) tap = { x: bx + w / 2, y: gy + by + 30, k: P(t, pick, pick + .35) };
+      });
+      ph += `<g transform="translate(${lerp(500, 0, k)},${gy})" opacity="${k}">${gg}</g>`;
+    }
+    gy += h + 34;
+  });
+  if (tap) ph += `<circle cx="${tap.x}" cy="${tap.y}" r="${30 + tap.k * 50}" fill="${C.ter}" opacity="${.45 * (1 - tap.k)}"/><g ${T(tap.x + 20, tap.y + 30, 1, -20)}><path d="M0,0 L0,90 Q0,120 30,120 L70,120 Q96,120 96,90 L96,40 Q96,20 76,20 L30,20 L30,-40 Q30,-60 15,-60 Q0,-60 0,-40 Z" fill="#F1C7A5" stroke="${C.ink}" stroke-width="6"/></g>`;
+  if (o.count) {
+    const ca = x.at(o.count.at != null ? o.count.at : 2), v = Math.round(lerp(o.count.from || 9, o.count.to || 3, eo(P(t, ca, ca + .6))));
+    const bk = t >= ca ? Math.min(1.1, pop(t, ca, .35)) : 1;
+    ph += `<g ${T(0, 1130, bk)}><rect x="-280" y="-52" width="560" height="104" rx="52" fill="${C.ter}"/><text y="16" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="46" fill="#fff">Ver ${v} ${v === 1 ? 'piso' : 'pisos'}</text></g>`;
+  }
+  s += `<g transform="translate(540,${py})">${ph}</g>`;
+  (o.fx || []).forEach((f) => { s += fxDraw(f, t, x); });
+  return s;
+}, (o.groups || []).map((g, gi) => ({ at: g.pick != null ? g.pick : (g.at != null ? g.at : .5 + gi * .6), off: g.pick != null ? 0 : .5, k: 'tap' })).concat(o.count ? [{ at: o.count.at, k: 'ding' }] : []));
+
 // Buscador + tarjetas de pisos con la gente que vive y su % contigo.
 // {city:'Madrid', typeFrom, typeTo, cardsAt, pctAt, flats:[{name, price, ppl:[[who, pct], ...]}]}
 F.search = (o) => base(o, (t, x) => {
@@ -550,7 +593,8 @@ const VC = {
       ws.forEach((w, i) => {
         const prev = ws[i - 1], gap = prev ? w.t - (prev.t + prev.d) : 0;
         const len = g.reduce((a, x) => a + x.w.length + 1, 0) + w.w.length;
-        const sentence = /^[A-ZÁÉÍÓÚÑ¿¡]/.test(w.w) && i > 0;
+        const cap = (z) => /^[A-ZÁÉÍÓÚÑ¿¡]/.test(z || '');
+        const sentence = cap(w.w) && i > 0 && !cap(ws[i - 1].w);
         if (g.length && (g.length >= 3 || len > 15 || gap > .25 || sentence)) { groups.push(g); g = []; }
         g.push(w);
       });

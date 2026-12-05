@@ -110,6 +110,24 @@ Diseña cada vídeo para eso:
 - Caseros que piden 2-3 meses de fianza + mes por adelantado (sin dar cifras inventadas como datos).
 Añade temas nuevos al banco cuando se te ocurran.
 
+### Casos concretos (idea de José, 05/12/2026): UN vídeo = UN perfil / UN filtro de la web
+Vídeos "individualizados": a quién va dirigido y cómo lo encuentra en Vive Conmigo con el filtro REAL de /buscar
+(estructura F de `explica/GUIA.md`, escena `F.filters`). Ideas (cada una es un vídeo distinto; no repetir en 6 vídeos):
+- Piso con gente de **tu misma carrera** (COMPAÑEROS QUE ESTUDIAN: Medicina, Derecho, Ingeniería… / "Mismos estudios que yo").
+- Vivir **solo con gente que trabaja** (OCUPACIÓN: Trabajador): horarios, silencio entre semana, sin fiestas un martes.
+- Piso **solo de estudiantes** (OCUPACIÓN: Estudiante).
+- Piso **solo chicas** / **solo chicos** (CON QUIÉN SE COMPARTE).
+- Fumadores: piso donde **se puede fumar dentro** / solo fuera / solo vapear (FUMAR EN EL PISO) — y su contrario, **no fumadores**.
+- Ir **con tu perro**: pisos pet-friendly (MASCOTAS: Solo pet-friendly).
+- Compañeros **de tu edad** (EDAD DE LOS COMPAÑEROS).
+- **Practicar idiomas** / Erasmus: compañeros que hablan inglés, francés… (IDIOMAS DE LOS COMPAÑEROS).
+- **Estancia corta** (prácticas, Erasmus, un cuatrimestre): ESTANCIA MÍNIMA 1 mes / 3 meses.
+- Compañeros **con tus aficiones**: gym, running, videojuegos, cine y series, salir de fiesta… (INTERESES DE LOS COMPAÑEROS).
+- **Gastos incluidos** para no pelearte por las facturas (GASTOS).
+- Ordenar por **"Más compatibles"**.
+- **Publicar tu habitación** para buscar compi aunque no seas el dueño.
+Reparto por bloque de ~6 vídeos: ~3 rivalidad, ~2 caso concreto, ~1 humor o producto.
+
 ## Variedad (obligatoria)
 Antes de escribir el spec, lee las últimas 6 líneas del LOG y cambia a la vez:
 - **Formato** (no repetir el del vídeo anterior; no más de 2 veces en los últimos 6).

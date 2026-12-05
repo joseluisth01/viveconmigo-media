@@ -1,0 +1,13 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+10%",
+  "music": "holiznacc0-currents-we-used-to-know",
+  "cover_ms": 2300,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Estudias Medicina…", "rate": "+6%", "pause": 0.1}, {"t": "y quieres vivir con gente que estudia lo mismo que tú?", "rate": "+12%"}]},
+    {"id": "ventaja", "vo": [{"t": "Mismos horarios, mismos exámenes…", "pause": 0.15}, {"t": "y alguien con quien repasar a las doce de la noche.", "rate": "+12%"}]},
+    {"id": "filtros", "vo": [{"t": "En Vive Conmigo, entra en buscar piso", "pause": 0.1}, {"t": "y marca: compañeros que estudian…", "pause": 0.15}, {"t": "Medicina.", "rate": "+2%"}]},
+    {"id": "resultados", "vo": [{"t": "Te salen los pisos donde ya vive gente de tu carrera,", "rate": "+14%", "pause": 0.1}, {"t": "con tu porcentaje de compatibilidad con cada uno.", "rate": "+14%"}]},
+    {"id": "cierre", "vo": [{"t": "Busca a los tuyos en Vive Conmigo punto es.", "pause": 0.2}, {"t": "¿Tú qué estudias? ¡Comenta!", "rate": "+8%"}]}
+  ]
+}
