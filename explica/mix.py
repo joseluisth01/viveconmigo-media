@@ -1,7 +1,11 @@
 # Junta la voz de cada escena en su sitio y sintetiza los efectos (pop, whoosh, ding, tap).
 # Uso: python3 mix.py plan.json carpeta  -> carpeta/vo.wav y carpeta/sfx.wav
-import json, sys, wave
-import numpy as np
+import json, subprocess, sys, wave
+try:
+    import numpy as np
+except ImportError:
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'numpy', '--break-system-packages'], check=True)
+    import numpy as np
 
 SR = 44100
 plan = json.load(open(sys.argv[1]))

@@ -5,7 +5,12 @@
 # Además calcula la envolvente de volumen (30 fps) de cada escena para mover la boca de la mascota.
 import asyncio, json, os, ssl, subprocess, sys, wave, array, math
 
-import edge_tts, edge_tts.communicate as comm
+try:
+    import edge_tts
+except ImportError:
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '-q', 'edge-tts', '--break-system-packages'], check=True)
+    import edge_tts
+import edge_tts.communicate as comm
 
 CA = '/root/.ccr/ca-bundle.crt'
 if os.path.exists(CA):

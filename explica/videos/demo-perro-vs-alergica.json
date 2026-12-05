@@ -1,0 +1,14 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+10%",
+  "music": "holiznacc0-toy-box",
+  "cover_ms": 2700,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "Vas a ver un piso compartido…", "pause": 0.15}, {"t": "y te recibe esto.", "rate": "+4%"}]},
+    {"id": "bandos", "vo": [{"t": "Unos no viven sin su perro.", "pause": 0.2}, {"t": "Y otros no pueden ni tenerlo cerca.", "rate": "+12%"}]},
+    {"id": "tarde", "vo": [{"t": "Y lo peor es que te enteras cuando ya has firmado.", "rate": "+12%"}]},
+    {"id": "buscar", "vo": [{"t": "En Vive Conmigo lo ves antes:", "pause": 0.15}, {"t": "si en el piso hay mascotas, cómo es la gente que vive allí, y cuánto encajas con cada uno.", "rate": "+16%"}]},
+    {"id": "encuesta", "vo": [{"t": "¿Tú de qué equipo eres?", "pause": 0.2}, {"t": "¿Team perro, o piso sin mascotas?", "pause": 0.15}, {"t": "¡Comenta!", "rate": "+6%"}]},
+    {"id": "cierre", "vo": [{"t": "Vive Conmigo punto es.", "pause": 0.2}, {"t": "Busca a los tuyos.", "rate": "+2%"}]}
+  ]
+}

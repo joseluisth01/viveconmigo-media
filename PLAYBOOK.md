@@ -3,6 +3,17 @@
 Instrucciones para la tarea programada que crea un vídeo vertical, lo sube a este repo
 y lo programa en Metricool (Instagram Reel + TikTok) para el MISMO DÍA (desde el 18/11/2026).
 
+## ⚠️ FORMATO OBLIGATORIO DESDE EL 06/12/2026: VÍDEOS ANIMADOS (`explica/`)
+José ha pedido que TODOS los vídeos sean como el explicativo animado del 04/12 ("¿Qué es Viveconmigo?"): personajes
+ilustrados, la mascota (la casita del logo), fondos de piso, efectos, subtítulos karaoke, voz, música y sonidos.
+**No vuelvas a usar el motor de tarjetas de texto (`engine.html` / `render.js` / `specs/` de la raíz): a José le parece
+"un formato de mierda".** Todo lo técnico está en **`explica/GUIA.md`** (léela ENTERA): guion en `explica/videos/<slug>.json`,
+escenas en `explica/videos/<slug>.js`, `node explica/render.js <slug> --probe …` / `--cover` / render final a `videos/<slug>.mp4`.
+De este PLAYBOOK siguen valiendo: Marca, REGLA DE ORO y banco de temas, Variedad (aplicada a estructura/fondos/reparto/música),
+Música (el id va en `"music"` del guion), Voz en off (estructura comercial; ahora 55–75 palabras y vídeo de 22–32 s),
+Publicación y Registro. Las secciones "Estructura de un vídeo", "Formatos", "Spec JSON" y "Portada" son del motor antiguo:
+la estructura y la portada nuevas están en la GUIA (portada = fotograma `cover_ms`, coverOffsetMs en `videos/<slug>.json`).
+
 ## Marca
 - Producto: **Vive Conmigo** (vive-conmigo.es). Web de pisos compartidos donde ves los hábitos
   de la gente del piso y tu **% de compatibilidad** con cada uno *antes* de escribir.
@@ -15,7 +26,7 @@ y lo programa en Metricool (Instagram Reel + TikTok) para el MISMO DÍA (desde e
 - Registro de humor: situaciones reconocibles (platos, fiestas, papel, horarios,
   tabaco, visitas, ruido, la nevera, el baño, la fianza). Sin estereotipos de grupos.
 
-## Estructura de un vídeo (18–28 s)
+## (Motor ANTIGUO, ya no se usa) Estructura de un vídeo (18–28 s)
 1. **Gancho** (escena `hook`, 2.4–3 s): primera frase que obliga a quedarse. Grande y corta.
 2. **Desarrollo** (2–5 escenas): lista numerada, chat, expectativa vs realidad, tipos de compi…
 3. **Giro hacia el producto** (escena `chips` o `profile` o `text`): qué resuelve Vive Conmigo.
@@ -109,7 +120,7 @@ Antes de escribir el spec, lee las últimas 6 líneas del LOG y cambia a la vez:
   "Cosas que…", "Si tu compi hace esto…", "A o B", "Esto me pasó…". Nunca el mismo dos veces seguidas.
 - El CTA no siempre igual: variar título y `foot`.
 
-## Formatos (rotar, no repetir el mismo dos veces seguidas)
+## Formatos (ideas de enfoque; con el motor nuevo se cuentan con escenas animadas, ver GUIA)
 - **Opinión impopular** (`quote` + `poll` o `text`) — de debate.
 - **A o B** (`poll`) — de debate, pide comentar A o B.
 - **Checklist** antes de alquilar / lo que tiene que tener tu compi ideal (`checklist`).
@@ -124,7 +135,7 @@ Antes de escribir el spec, lee las últimas 6 líneas del LOG y cambia a la vez:
 - **Inquilino que busca compi** (publica tu habitación aunque no seas el dueño) con `text` + `chips`.
 - **Cómo funciona el % de compatibilidad** (`profile`).
 
-## Spec JSON (motor `engine.html`)
+## (Motor ANTIGUO, ya no se usa) Spec JSON (motor `engine.html`)
 Temas de color: `cream`, `ink`, `terra`, `olive`, `sand`, `rust`. Alternar fondos claros y oscuros.
 En cualquier texto, `*palabra*` = cursiva en color de acento.
 - `hook` / `text`: `{ lines:[{t, size?, accent?, it?, sans?, soft?, pop?, wait?}], flags?, label?, step?, gap? }`
@@ -176,7 +187,8 @@ la voz **vende la web**: explica qué es Vive Conmigo y por qué te soluciona es
   sin `vo`, publica igualmente y dilo en el resumen.
 - Comprueba el audio: volumedetect mean_volume > -35 dB y que el `.json` del vídeo tenga `"voice"`. En el LOG: `Voz: alvaro`.
 
-### Portada (OBLIGATORIA)
+### Portada (OBLIGATORIA) — con el motor nuevo: `cover_ms` del guion + `node explica/render.js <slug> --cover` (ver GUIA)
+(Lo de abajo es del motor antiguo.)
 `cover: { kicker, title, theme, size? }` en la raíz del spec. Es lo que se ve en el perfil, así que
 tiene que leerse de un vistazo: kicker corto (POV, Red flags, Opinión impopular, A o B, Checklist…),
 título de 4-9 palabras con una palabra en `*cursiva*`, tema de color distinto al de la portada anterior.
