@@ -1,0 +1,14 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+10%",
+  "music": "monplaisir-red-hair-blue-sky",
+  "cover_ms": 2300,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Fumas…", "rate": "+4%", "pause": 0.12}, {"t": "y cada cigarro es bajar a la calle?", "rate": "+12%"}]},
+    {"id": "dolor", "vo": [{"t": "Y si fumas dentro… tus compis, tosiendo.", "pause": 0.15}, {"t": "Mal rollo para todos.", "rate": "+6%"}]},
+    {"id": "filtros", "vo": [{"t": "En Vive Conmigo, entra en buscar piso", "pause": 0.1}, {"t": "y marca: fumar en el piso…", "pause": 0.15}, {"t": "permitido dentro.", "rate": "+4%"}]},
+    {"id": "resultados", "vo": [{"t": "Te salen los pisos donde se puede fumar,", "rate": "+14%", "pause": 0.1}, {"t": "con la gente que vive allí y tu porcentaje de compatibilidad.", "rate": "+16%"}]},
+    {"id": "bandos", "vo": [{"t": "¿Y si no fumas?", "pause": 0.12}, {"t": "Marca no fumadores.", "pause": 0.15}, {"t": "Cada uno, con los suyos.", "rate": "+6%"}]},
+    {"id": "cierre", "vo": [{"t": "Búscalo en Vive Conmigo punto es.", "pause": 0.2}, {"t": "¿Dentro, en el balcón o nada? ¡Comenta!", "rate": "+10%"}]}
+  ]
+}
