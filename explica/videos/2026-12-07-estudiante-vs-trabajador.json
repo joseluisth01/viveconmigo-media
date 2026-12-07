@@ -1,0 +1,14 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+10%",
+  "music": "loyalty-frea-enby",
+  "cover_ms": 3500,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Estudiante y trabajador…", "rate": "+6%", "pause": 0.08}, {"t": "en el mismo piso?", "pause": 0.15}, {"t": "¿Buena idea, o desastre?", "rate": "+12%"}]},
+    {"id": "noche", "vo": [{"t": "Uno estudia hasta las tres de la mañana…", "rate": "+8%"}]},
+    {"id": "manana", "vo": [{"t": "y el otro se levanta a las siete.", "pause": 0.2}, {"t": "Y eso nadie te lo cuenta antes de mudarte.", "rate": "+14%"}]},
+    {"id": "perfil", "vo": [{"t": "En Vive Conmigo, sí:", "pause": 0.12}, {"t": "ves si la gente del piso estudia o trabaja, sus horarios…", "rate": "+16%", "pause": 0.1}, {"t": "y tu porcentaje de compatibilidad con cada uno.", "rate": "+16%"}]},
+    {"id": "encuesta", "vo": [{"t": "¿Tú con quién vivirías?", "pause": 0.15}, {"t": "¿Con estudiantes, o con gente que trabaja?", "pause": 0.12}, {"t": "¡Comenta!", "rate": "+6%"}]},
+    {"id": "cierre", "vo": [{"t": "Vive Conmigo punto es.", "pause": 0.2}, {"t": "Mira con quién vives antes de mudarte.", "rate": "+8%"}]}
+  ]
+}
