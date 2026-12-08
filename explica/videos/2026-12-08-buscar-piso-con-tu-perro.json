@@ -1,0 +1,14 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+10%",
+  "music": "loyalty-frea-yippee",
+  "cover_ms": 2400,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Buscas piso…", "rate": "+6%", "pause": 0.1}, {"t": "y tu perro viene en el pack?", "rate": "+12%"}]},
+    {"id": "portazo", "vo": [{"t": "Preguntas por la habitación…", "pause": 0.15}, {"t": "y la respuesta de siempre:", "rate": "+8%", "pause": 0.1}, {"t": "¿Con perro? ¡Ni hablar!", "rate": "+4%"}]},
+    {"id": "filtros", "vo": [{"t": "En Vive Conmigo, entra en buscar piso", "pause": 0.1}, {"t": "y marca: solo pet friendly.", "pause": 0.15}, {"t": "Y en intereses… mascotas.", "rate": "+6%"}]},
+    {"id": "resultados", "vo": [{"t": "Te salen pisos donde tu perro es bienvenido…", "rate": "+12%"}]},
+    {"id": "compis", "vo": [{"t": "y conoces antes a la gente que vive allí,", "rate": "+14%", "pause": 0.1}, {"t": "con tu compatibilidad con cada uno.", "rate": "+14%"}]},
+    {"id": "cierre", "vo": [{"t": "Busca piso con tu perro en Vive Conmigo punto es.", "pause": 0.2}, {"t": "¿Cómo se llama el tuyo? ¡Comenta!", "rate": "+8%"}]}
+  ]
+}
