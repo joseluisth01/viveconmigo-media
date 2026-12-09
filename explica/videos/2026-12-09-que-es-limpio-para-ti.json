@@ -1,0 +1,13 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+10%",
+  "music": "loyalty-frea-can-t-stop-my-feet",
+  "cover_ms": 2600,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Para ti esto es un baño limpio?", "rate": "+8%", "pause": 0.2}, {"t": "Pues para tu compi… sí.", "rate": "+4%"}]},
+    {"id": "cocina", "vo": [{"t": "Uno limpia cada día…", "pause": 0.1}, {"t": "y el otro no ve la suciedad.", "rate": "+12%", "pause": 0.15}, {"t": "Y te enteras cuando ya vives allí.", "rate": "+14%"}]},
+    {"id": "match", "vo": [{"t": "En Vive Conmigo lo ves antes:", "pause": 0.12}, {"t": "cuánto limpia la gente del piso, sus horarios…", "rate": "+16%", "pause": 0.1}, {"t": "y tu porcentaje de compatibilidad con cada uno.", "rate": "+16%"}]},
+    {"id": "encuesta", "vo": [{"t": "¿Y tú?", "pause": 0.1}, {"t": "¿Limpiar cada día… o ya lo hago el finde?", "rate": "+10%", "pause": 0.12}, {"t": "¡Comenta!", "rate": "+6%"}]},
+    {"id": "cierre", "vo": [{"t": "Vive Conmigo punto es.", "pause": 0.2}, {"t": "Antes de mudarte, mira con quién.", "rate": "+8%"}]}
+  ]
+}
