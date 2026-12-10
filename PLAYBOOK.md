@@ -19,6 +19,10 @@ De este PLAYBOOK siguen valiendo: Marca, REGLA DE ORO y banco de temas, Variedad
 música), Música (id en `"music"` del guion; `alegre` o `chill`), Publicación y Registro. La voz y la duración las marca la GUIA 3D
 (voz `es-ES-ElviraNeural` o `es-ES-AlvaroNeural`, 25-35 s).
 
+## Pendiente para cuando se apriete con las redes (José, 10/12)
+- Fijar 3 publicaciones en Instagram que expliquen la cuenta de un vistazo: **Buscas piso** / **Tienes piso** (también inquilino) / **Convivencia**.
+- Historias destacadas por tema con esos mismos nombres (idea sacada de @unipisos_official). No hacerlo hasta que José lo pida.
+
 ## Marca
 - Producto: **Vive Conmigo** (vive-conmigo.es). Web de pisos compartidos donde ves los hábitos
   de la gente del piso y tu **% de compatibilidad** con cada uno *antes* de escribir.
