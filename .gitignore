@@ -3,3 +3,5 @@ node_modules
 explica/vo/
 explica/out/
 explica/probe/
+explica3d/out/
+explica3d/videos/*/vo/

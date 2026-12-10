@@ -1,0 +1,9 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-go-to-the-picnic", "cover_ms": 9500,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Y si pudieras conocer a tus compañeros de piso antes de entrar a vivir?"}]},
+    {"id": "perfiles", "vo": [{"t": "En Vive Conmigo ves quién vive en cada piso:", "pause": 0.15}, {"t": "su edad, si estudia o trabaja y qué estudia,", "pause": 0.1}, {"t": "sus horarios, si fuma o si tiene mascota."}]},
+    {"id": "match", "vo": [{"t": "Rellenas tu perfil de convivencia y ves cuánto encajas con cada uno."}]},
+    {"id": "filtros", "vo": [{"t": "Puedes buscar pisos con gente que estudia lo mismo que tú,", "pause": 0.1}, {"t": "o solo con gente que trabaja."}]},
+    {"id": "inquilino", "vo": [{"t": "¿Vives de alquiler y se queda una habitación libre?", "pause": 0.15}, {"t": "Súbela tú y busca compi, sin ser el propietario."}]},
+    {"id": "cta", "vo": [{"t": "Es gratis, en Vive Conmigo punto es.", "pause": 0.15}, {"t": "Busca por las personas, no por las paredes."}]}
+  ] }

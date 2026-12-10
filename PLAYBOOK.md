@@ -3,16 +3,21 @@
 Instrucciones para la tarea programada que crea un vídeo vertical, lo sube a este repo
 y lo programa en Metricool (Instagram Reel + TikTok) para el MISMO DÍA (desde el 18/11/2026).
 
-## ⚠️ FORMATO OBLIGATORIO DESDE EL 06/12/2026: VÍDEOS ANIMADOS (`explica/`)
-José ha pedido que TODOS los vídeos sean como el explicativo animado del 04/12 ("¿Qué es Viveconmigo?"): personajes
-ilustrados, la mascota (la casita del logo), fondos de piso, efectos, subtítulos karaoke, voz, música y sonidos.
-**No vuelvas a usar el motor de tarjetas de texto (`engine.html` / `render.js` / `specs/` de la raíz): a José le parece
-"un formato de mierda".** Todo lo técnico está en **`explica/GUIA.md`** (léela ENTERA): guion en `explica/videos/<slug>.json`,
-escenas en `explica/videos/<slug>.js`, `node explica/render.js <slug> --probe …` / `--cover` / render final a `videos/<slug>.mp4`.
-De este PLAYBOOK siguen valiendo: Marca, REGLA DE ORO y banco de temas, Variedad (aplicada a estructura/fondos/reparto/música),
-Música (el id va en `"music"` del guion), Voz en off (estructura comercial; ahora 55–75 palabras y vídeo de 22–32 s),
-Publicación y Registro. Las secciones "Estructura de un vídeo", "Formatos", "Spec JSON" y "Portada" son del motor antiguo:
-la estructura y la portada nuevas están en la GUIA (portada = fotograma `cover_ms`, coverOffsetMs en `videos/<slug>.json`).
+## ⚠️ FORMATO OBLIGATORIO DESDE EL 11/12/2026: VÍDEOS 3D (`explica3d/`)
+El 10/12 José aprobó el vídeo de lanzamiento en 3D (`videos/2026-12-10-lanzamiento-3d.mp4`) y pidió que **todos los
+vídeos salgan con esa estética**: escenas 3D luminosas en los colores de la marca, el piso visto como maqueta, fichas de los
+compañeros, % de compatibilidad, filtros… Son vídeos "más currados". Todo lo técnico está en **`explica3d/GUIA.md`**
+(léela ENTERA y copia/adapta `explica3d/videos/2026-12-10-lanzamiento-3d/`): `node explica3d/render.js <slug> --probe …`,
+`--cover` y render final a `videos/<slug>.mp4` (+ `-cover.jpg` + `.json` con coverOffsetMs).
+- NUNCA estética oscura, de suspense o terror (la primera versión con noche, siluetas y fiesta no le gustó nada).
+- Los vídeos tienen que explicar las funciones principales (conocer a los compis antes de entrar: edad, si estudian o
+  trabajan, qué estudian, horarios, si fuman, mascotas; compatibilidad; filtros por personas; inquilino que sube su piso),
+  aplicadas al tema del día. Nada de relleno (música, platos) como protagonista.
+- Ya no se usan ni el motor 2D animado `explica/` (salvo sus scripts de voz y mezcla, que reutiliza `explica3d`) ni el de
+  tarjetas de texto de la raíz.
+De este PLAYBOOK siguen valiendo: Marca, REGLA DE ORO y banco de temas, Variedad (aplicada a escenas, encuadres, reparto y
+música), Música (id en `"music"` del guion; `alegre` o `chill`), Publicación y Registro. La voz y la duración las marca la GUIA 3D
+(voz `es-ES-ElviraNeural` o `es-ES-AlvaroNeural`, 25-35 s).
 
 ## Marca
 - Producto: **Vive Conmigo** (vive-conmigo.es). Web de pisos compartidos donde ves los hábitos

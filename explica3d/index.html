@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Inter;font-weight:400;src:url(fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:Inter;font-weight:500;src:url(fonts/inter-latin-500-normal.woff2)}
+@font-face{font-family:Inter;font-weight:600;src:url(fonts/inter-latin-600-normal.woff2)}
+@font-face{font-family:Fraunces;font-style:normal;src:url(fonts/fraunces-latin-wght-normal.woff2)}
+@font-face{font-family:Fraunces;font-style:italic;src:url(fonts/fraunces-latin-wght-italic.woff2)}
+html,body{margin:0;background:#000} canvas{display:block} #gl{position:absolute;left:-9999px}
+</style></head><body>
+<canvas id="gl" width="1080" height="1920"></canvas>
+<canvas id="out" width="1080" height="1920"></canvas>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module">
+const slug = new URLSearchParams(location.search).get('v');
+import('./videos/' + slug + '/main.js').catch((e) => console.error('main.js: ' + e.message));
+</script>
+</body></html>
