@@ -1,0 +1,13 @@
+{
+  "voice": "es-ES-AlvaroNeural",
+  "rate": "+10%",
+  "music": "loyalty-frea-sweet-sun",
+  "cover_ms": 2750,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Quieres soltarte con el inglés…", "rate": "+6%", "pause": 0.1}, {"t": "sin pisar una academia?", "rate": "+12%"}]},
+    {"id": "desayuno", "vo": [{"t": "El truco: vivir con gente que lo hable.", "pause": 0.15}, {"t": "Practicas cada día… ¡hasta desayunando!", "rate": "+12%"}]},
+    {"id": "filtros", "vo": [{"t": "En Vive Conmigo, entra en buscar piso", "pause": 0.1}, {"t": "y marca: idiomas de los compañeros…", "pause": 0.15}, {"t": "inglés.", "rate": "+2%"}]},
+    {"id": "match", "vo": [{"t": "Ves quién vive en cada piso antes de mudarte,", "rate": "+14%", "pause": 0.1}, {"t": "y tu porcentaje de compatibilidad con cada uno.", "rate": "+14%"}]},
+    {"id": "cierre", "vo": [{"t": "Busca piso y practica en Vive Conmigo punto es.", "pause": 0.2}, {"t": "¿Qué idioma quieres practicar? ¡Comenta!", "rate": "+8%"}]}
+  ]
+}
