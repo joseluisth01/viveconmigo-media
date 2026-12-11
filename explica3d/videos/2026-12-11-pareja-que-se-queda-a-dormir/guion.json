@@ -1,0 +1,8 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+10%", "music": "loyalty-frea-ice-cream-with-you", "cover_ms": 3150,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Tu compi trae a su pareja a dormir… cuatro noches por semana?"}]},
+    {"id": "bandos", "vo": [{"t": "Para unos es normal: es su casa.", "pause": 0.15}, {"t": "Para otros, es uno más en el piso… que no paga."}]},
+    {"id": "fichas", "vo": [{"t": "Y eso, normalmente, lo descubres al mudarte.", "pause": 0.15}, {"t": "En Vive Conmigo lo ves antes: quién vive, si estudia o trabaja,", "pause": 0.1}, {"t": "si recibe visitas y si su pareja se queda a dormir."}]},
+    {"id": "match", "vo": [{"t": "Ves tu compatibilidad con cada uno", "pause": 0.1}, {"t": "y ordenas por los más compatibles."}]},
+    {"id": "cta", "vo": [{"t": "Encuentra con quién encajas en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Pareja a dormir: sí o no? ¡Comenta!"}]}
+  ] }
