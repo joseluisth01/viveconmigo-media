@@ -1,0 +1,8 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-hug-convoy", "cover_ms": 4150,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Te vas tres meses de prácticas… y todos los pisos te piden mínimo un año?"}]},
+    {"id": "filtros", "vo": [{"t": "Tranqui.", "pause": 0.12}, {"t": "En Vive Conmigo entras en buscar piso, marcas estancia mínima: tres meses,", "pause": 0.1}, {"t": "y te quedan los pisos que aceptan estancias cortas."}]},
+    {"id": "fichas", "vo": [{"t": "Y antes de escribir, conoces a tus compis:", "pause": 0.12}, {"t": "su edad, si estudian o trabajan, sus horarios,", "pause": 0.1}, {"t": "si fuman o si tienen mascota."}]},
+    {"id": "match", "vo": [{"t": "Y ves tu compatibilidad con cada uno antes de hacer la maleta."}]},
+    {"id": "cta", "vo": [{"t": "Busca tu habitación en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Prácticas, Erasmus o cuatrimestre? ¡Comenta!"}]}
+  ] }
