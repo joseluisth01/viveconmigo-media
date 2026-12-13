@@ -1,0 +1,8 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+10%", "music": "loyalty-frea-love-train", "cover_ms": 7900,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Tú te levantas a las siete… y tu compi se acuesta a las tres?"}]},
+    {"id": "bandos", "vo": [{"t": "Uno pone la cafetera y la ducha a las siete.", "pause": 0.12}, {"t": "El otro hace vida cuando el resto duerme.", "pause": 0.12}, {"t": "Y los dos acaban sin dormir."}]},
+    {"id": "fichas", "vo": [{"t": "En Vive Conmigo lo sabes antes de entrar:", "pause": 0.12}, {"t": "quién vive, si estudia o trabaja,", "pause": 0.08}, {"t": "a qué hora se levanta y se acuesta, y si fuma."}]},
+    {"id": "match", "vo": [{"t": "Pones tus horarios en tu perfil de convivencia", "pause": 0.08}, {"t": "y ves tu porcentaje con cada uno."}]},
+    {"id": "cta", "vo": [{"t": "Elige con quién encajas en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Madrugador o noctámbulo? ¡Comenta!"}]}
+  ] }
