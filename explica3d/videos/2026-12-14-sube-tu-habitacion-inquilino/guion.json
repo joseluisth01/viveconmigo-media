@@ -1,0 +1,9 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "monplaisir-red-hair-blue-sky", "cover_ms": 12450,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "Tu compi deja el piso… y ahora te toca a ti buscar a alguien."}]},
+    {"id": "dolor", "vo": [{"t": "No eres el dueño,", "pause": 0.1}, {"t": "y no quieres meter en casa a cualquiera."}]},
+    {"id": "movil", "vo": [{"t": "Con Vive Conmigo la subes tú, aunque no seas el propietario:", "pause": 0.12}, {"t": "marcas que vives aquí, pones el precio y publicas."}]},
+    {"id": "fichas", "vo": [{"t": "Tu anuncio sale con vuestras fichas:", "pause": 0.1}, {"t": "edad, si estudiáis o trabajáis, horarios,", "pause": 0.08}, {"t": "si fumáis o hay mascota."}]},
+    {"id": "match", "vo": [{"t": "Y quien busca ve su compatibilidad con vosotros.", "pause": 0.12}, {"t": "Así te escriben los que encajan."}]},
+    {"id": "cta", "vo": [{"t": "Sube tu habitación gratis en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Te ha tocado buscar compi? ¡Comenta!"}]}
+  ] }
