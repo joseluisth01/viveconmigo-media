@@ -1,0 +1,10 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+12%", "music": "loyalty-frea-friend-to-friend", "cover_ms": 2750,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Y si en vez de buscar un piso… buscaras a tu gente?"}]},
+    {"id": "tablon", "vo": [{"t": "Para eso está el tablón de Vive Conmigo:", "pause": 0.1}, {"t": "personas que buscan habitación", "pause": 0.08}, {"t": "y personas que tienen un hueco en su piso."}]},
+    {"id": "ficha", "vo": [{"t": "En cada anuncio ves cómo vive esa persona:", "pause": 0.1}, {"t": "si estudia o trabaja, si fuma,", "pause": 0.05}, {"t": "si madruga, si le gusta el orden."}]},
+    {"id": "filtros", "vo": [{"t": "Puedes filtrar por presupuesto, tabaco o aficiones."}]},
+    {"id": "chat", "vo": [{"t": "Con tu perfil de convivencia ves cuánto encajáis.", "pause": 0.1}, {"t": "Y si te cuadra, le escribes por el chat, sin dar tu teléfono."}]},
+    {"id": "publica", "vo": [{"t": "¿Prefieres que te escriban a ti?", "pause": 0.08}, {"t": "Publica tu anuncio, es gratis."}]},
+    {"id": "cta", "vo": [{"t": "Entra en Vive Conmigo punto es.", "pause": 0.12}, {"t": "¿Qué es lo primero que miras de tus compis?"}]}
+  ] }

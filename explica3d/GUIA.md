@@ -67,3 +67,13 @@ y con `lights(s)`; mira el `livingRoom('day')` de la primera versión en el hist
 - Gancho visual + pregunta en el primer segundo y medio. Siempre hay algo moviéndose (cámara, personajes, tarjetas).
 - Nada de ciudades, cifras inventadas ni testimonios. Nombres, edades, % y precios son de los personajes (ilustrativos).
 - Sin emojis en pantalla. Marca de agua `@VIVECONMIGOAPP` en y=1660 (se quita en la escena final con `noMark: true`).
+
+## Enseñar la web real (`explica3d/web.js`, desde el 17/12/2026)
+Ejemplo completo: `videos/2026-12-17-tablon-de-personas/` (tablón 3D en la pared + móvil gigante con /tablon en movimiento).
+- Capturas en `assets/web/AAAA-MM-DD/` (móvil 390 px a 2x, recortadas a ~2200 px CSS; `coords.json` con las posiciones). Una captura
+  por estado (antes/después de pulsar un filtro). Antes de capturar: rechazar cookies, ocultar contadores, zonas y anuncios con ciudad.
+- `loadImages(base, nombres)` (con `await`), `phone3d(escena)` → `.show(imgA, scrollCSS, imgB, mezcla)`, `.screen(cam, x, y)`;
+  `cursor3d(movil).at(x, y, pulsación, visible)`; `tapWave`, `lens` (lupa: recorte real ampliado) y `mark` (anillo). Todo en px CSS.
+- Esperar a las fuentes (`document.fonts.load`) antes de crear texturas con texto. Personajes a la altura de los ojos: usar `mkp` del ejemplo
+  (pelo más alto, ojos y sonrisa); para saludar hacia fuera, `raz` positivo.
+- El 17/12 la web ya no muestra las etiquetas «muestra»: el vídeo pone «Anuncios de muestra» encima.
