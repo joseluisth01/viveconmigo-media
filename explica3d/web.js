@@ -54,3 +54,45 @@ export function lens(g, img, [sx, sy, sw, sh], x, y, w, { a = 1, r = 34, from = 
 }
 // Resaltado (anillo redondeado) de un elemento [x,y,w,h] dentro de una lupa
 export function mark(g, at, [x, y, w, h], k, col = '#C75B3C') { if (k <= 0) return; const p = at(x, y), q = at(x + w, y + h), m = 7 + (1 - eo(k)) * 26; g.save(); g.globalAlpha = clamp(k * 2); g.strokeStyle = col; g.lineWidth = 7; const hh = q.y - p.y + m * 2; rr(g, p.x - m, p.y - m, q.x - p.x + m * 2, hh, Math.min(hh / 2, 50)); g.stroke(); g.restore(); }
+
+// Portátil 3D abierto (base en y=0, pantalla mirando a +z). Misma API que phone3d: show(imgA, scroll, imgB, mezcla), local, screen.
+// cssW = ancho CSS de la captura (1280 en escritorio). scrCam(x, y, span) da un encuadre {p, l} mirando de frente a un punto de la pantalla
+// (x, y en px CSS de la VENTANA visible, no de la página) con `span` px CSS de ancho visibles (para lienzo 9:16 y fov 36).
+export function laptop3d(parent, { w = 3.9, h = 2.44, cssW = 1280, body = 0xd9d3c9, bezel = 0x2a2622, lean = -.16 } = {}) {
+  const g = new THREE.Group(); parent.add(g);
+  const bmat = mat(body, { flatShading: false, roughness: .5 });
+  const base = new THREE.Mesh(new THREE.ExtrudeGeometry(rrShape(w + .3, 2.7, .12), { depth: .09, bevelEnabled: true, bevelSize: .02, bevelThickness: .02, bevelSegments: 2 }), bmat);
+  base.rotation.x = -Math.PI / 2; base.position.y = .0; base.castShadow = base.receiveShadow = true; g.add(base);
+  const kb = new THREE.Mesh(new THREE.PlaneGeometry(w - .5, 1.05), mat(0x3a3631)); kb.rotation.x = -Math.PI / 2; kb.position.set(0, .115, -.35); g.add(kb);
+  for (let r = 0; r < 4; r++) for (let c = 0; c < 13; c++) { const k = new THREE.Mesh(new THREE.BoxGeometry(.21, .02, .19), mat(0xf4efe7)); k.position.set(-1.45 + c * .242, .125, -.75 + r * .25); g.add(k); }
+  const tp = new THREE.Mesh(new THREE.PlaneGeometry(1.15, .62), mat(0xcbc4b8)); tp.rotation.x = -Math.PI / 2; tp.position.set(0, .114, .78); g.add(tp);
+  const hinge = new THREE.Group(); hinge.position.set(0, .1, -1.3); hinge.rotation.x = lean; g.add(hinge);
+  const inner = new THREE.Group(); inner.position.set(0, (h + .3) / 2 + .02, 0); hinge.add(inner);
+  const lid = new THREE.Mesh(new THREE.ExtrudeGeometry(rrShape(w + .2, h + .3, .14), { depth: .06, bevelEnabled: true, bevelSize: .02, bevelThickness: .02, bevelSegments: 2 }), bmat);
+  lid.position.z = -.1; lid.castShadow = true; inner.add(lid);
+  const bz = new THREE.Mesh(new THREE.ShapeGeometry(rrShape(w + .14, h + .22, .1), 8), mat(bezel)); bz.position.z = -.012; inner.add(bz);
+  const sw = w, sh = h, geo = new THREE.PlaneGeometry(sw, sh);
+  const mk = (z) => { const m = new THREE.Mesh(geo, new THREE.MeshBasicMaterial({ color: 0xffffff, toneMapped: false, transparent: true, fog: false })); m.position.z = z; inner.add(m); return m; };
+  const A = mk(.002), B = mk(.006); B.renderOrder = 2;
+  const viewH = cssW * sh / sw;
+  const texs = new Map();
+  const texOf = (src) => { let t = texs.get(src); if (!t) { t = src.isTexture ? src : new THREE.Texture(src); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; t.needsUpdate = true; texs.set(src, t); } return t; };
+  const put = (m, src, scroll) => { const t = texOf(src), im = t.image, hc = im.height / (im.width / cssW), s = clamp(scroll, 0, Math.max(0, hc - viewH)); t.repeat.set(1, viewH / hc); t.offset.set(0, 1 - (s + viewH) / hc); if (m.material.map !== t) { m.material.map = t; m.material.needsUpdate = true; } return s; };
+  let sc = 0;
+  const loc = (x, y) => [(x / cssW - .5) * sw, (.5 - y / viewH) * sh];
+  return { g, inner, viewH, cssW,
+    show(a, scroll = 0, b = null, k = 0) { sc = put(A, a, scroll); B.visible = !!b && k > 0; if (B.visible) { put(B, b, scroll); B.material.opacity = k; } return sc; },
+    local(x, y) { return loc(x, y - sc); },
+    screen(cam, x, y, z = .01) { const [a, b] = this.local(x, y); return toScreen(wpos(inner, a, b, z), cam); },
+    scrCam(x, y, span, fov = 36) {
+      g.updateMatrixWorld(true); const [a, b] = loc(x, y), d = (span / cssW * sw) * (H / W) / 2 / Math.tan(fov * Math.PI / 360);
+      const l = inner.localToWorld(new THREE.Vector3(a, b, 0)), p = inner.localToWorld(new THREE.Vector3(a, b, d));
+      return { p: [p.x, p.y, p.z], l: [l.x, l.y, l.z] };
+    },
+  };
+}
+// Lupa para capturas de escritorio (cssW distinto de 390). rect y la función devuelta, en px CSS de esa captura.
+export function lensW(g, img, [sx, sy, sw, sh], x, y, w, o = {}) {
+  const k = 390 / (o.cssW || 1280), at = lens(g, img, [sx * k, sy * k, sw * k, sh * k], x, y, w, o);
+  return (cx, cy) => at(cx * k, cy * k);
+}

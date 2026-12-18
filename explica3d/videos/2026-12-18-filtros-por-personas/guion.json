@@ -1,0 +1,10 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-yippee", "cover_ms": 24900,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿De qué te sirve un piso bonito…", "pause": 0.05}, {"t": "si no encajas con quien vive dentro?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo buscas piso por las personas,", "pause": 0.05}, {"t": "no por las paredes."}]},
+    {"id": "filtros", "vo": [{"t": "Entra en Buscar piso, abre los filtros", "pause": 0.08}, {"t": "y elige con quién quieres vivir:", "pause": 0.1}, {"t": "que no fumen,", "pause": 0.05}, {"t": "que estudien Medicina,", "pause": 0.05}, {"t": "que sean estudiantes", "pause": 0.03}, {"t": "o que hablen inglés."}]},
+    {"id": "pisos", "vo": [{"t": "Y solo te quedan los pisos donde vive gente así."}]},
+    {"id": "orden", "vo": [{"t": "Con tu perfil de convivencia, ordena por Más compatibles", "pause": 0.08}]},
+    {"id": "ranking", "vo": [{"t": "y verás primero los pisos donde más encajas."}]},
+    {"id": "cta", "vo": [{"t": "Pruébalo gratis en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Qué filtro marcarías tú primero?"}]}
+  ] }

@@ -1,0 +1,76 @@
+{
+ "panel": [
+  32,
+  497,
+  310,
+  2820
+ ],
+ "No fumadores": [
+  153,
+  1511,
+  113,
+  34
+ ],
+ "Medicina": [
+  148,
+  2376,
+  82,
+  34
+ ],
+ "Estudiante": [
+  153,
+  2537,
+  90,
+  34
+ ],
+ "Inglés": [
+  136,
+  2749,
+  63,
+  34
+ ],
+ "sort": [
+  55,
+  3253,
+  264,
+  41
+ ],
+ "H": 3357,
+ "h:COMPAÑEROS QUE ESTUDIAN": [
+  55,
+  2295,
+  264,
+  17
+ ],
+ "h:FUMAR EN EL PISO": [
+  55,
+  1482,
+  264,
+  17
+ ],
+ "h:OCUPACIÓN": [
+  55,
+  2508,
+  264,
+  17
+ ],
+ "h:IDIOMAS DE LOS COMPAÑEROS": [
+  55,
+  2720,
+  264,
+  17
+ ],
+ "h:ORDENAR POR": [
+  55,
+  3224,
+  264,
+  17
+ ],
+ "afinidad": [
+  55,
+  2157,
+  264,
+  66
+ ],
+ "url": "https://vive-conmigo.es/buscar"
+}
