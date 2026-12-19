@@ -1,0 +1,9 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+9%", "music": "loyalty-frea-sweet-sun", "cover_ms": 5700,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Sobra una habitación en tu piso…", "pause": 0.05}, {"t": "y el casero no la anuncia?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo la publicas tú,", "pause": 0.08}, {"t": "seas o no el propietario."}]},
+    {"id": "pasos", "vo": [{"t": "Rellenas tu perfil de convivencia,", "pause": 0.08}, {"t": "pones zona, precio, fotos y normas de la casa,", "pause": 0.08}, {"t": "y marcas que el propietario está al tanto."}]},
+    {"id": "buscador", "vo": [{"t": "Tu habitación sale en el buscador", "pause": 0.05}, {"t": "con la etiqueta: lo publica un inquilino."}]},
+    {"id": "match", "vo": [{"t": "Y quien la vea sabe cuánto encaja contigo", "pause": 0.03}, {"t": "antes de escribirte."}]},
+    {"id": "cta", "vo": [{"t": "Publícala gratis en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Qué le pedirías a tu próximo compi?"}]}
+  ] }
