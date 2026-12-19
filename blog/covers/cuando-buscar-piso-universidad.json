@@ -1,0 +1,16 @@
+{
+ "kicker": "Estudiantes · próximo curso",
+ "title": "¿Cuándo buscar *piso*?",
+ "sub": "Calendario mes a mes para tener habitación en septiembre.",
+ "theme": "terra",
+ "svg": "<path d=\"M40 590 H600\" stroke=\"#FAF7F2\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n<g stroke=\"#1F1B16\" stroke-width=\"6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"70\" y=\"170\" width=\"350\" height=\"330\" rx=\"22\" fill=\"#FAF7F2\"/><path d=\"M70 256 V192 a22 22 0 0 1 22 -22 H398 a22 22 0 0 1 22 22 V256 Z\" fill=\"#A6462A\"/><path d=\"M150 140 V194 M340 140 V194\" stroke-width=\"12\"/></g>\n<text x=\"245\" y=\"234\" text-anchor=\"middle\" font-family=\"Fraunces\" font-weight=\"600\" font-size=\"46\" fill=\"#FAF7F2\">JULIO</text>\n<g fill=\"#CFC6B8\"><rect x=\"100\" y=\"282\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"160\" y=\"282\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"220\" y=\"282\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"280\" y=\"282\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"340\" y=\"282\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"100\" y=\"340\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"160\" y=\"340\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"220\" y=\"340\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"340\" y=\"340\" width=\"48\" height=\"42\" rx=\"9\"/></g>\n<g fill=\"#F3E3BF\"><rect x=\"100\" y=\"398\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"160\" y=\"398\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"220\" y=\"398\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"280\" y=\"398\" width=\"48\" height=\"42\" rx=\"9\"/><rect x=\"340\" y=\"398\" width=\"48\" height=\"42\" rx=\"9\"/></g>\n<rect x=\"280\" y=\"340\" width=\"48\" height=\"42\" rx=\"9\" fill=\"#E58A6D\"/><ellipse cx=\"304\" cy=\"361\" rx=\"44\" ry=\"37\" fill=\"none\" stroke=\"#C75B3C\" stroke-width=\"6\"/>\n<g transform=\"translate(440 470) rotate(-18)\" stroke=\"#FAF7F2\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"30\" cy=\"30\" r=\"36\" fill=\"#F3E3BF\"/><circle cx=\"22\" cy=\"30\" r=\"10\" fill=\"#C75B3C\"/><path d=\"M66 30 H170 M142 30 V54 M166 30 V60\" fill=\"none\" stroke-width=\"11\"/></g>",
+ "cards": [
+  {
+   "x": 200,
+   "y": -60,
+   "t": "Habitación para septiembre",
+   "small": "Plaza confirmada en julio",
+   "pill": "Reservada ✓"
+  }
+ ]
+}
