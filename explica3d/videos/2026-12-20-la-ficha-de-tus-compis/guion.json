@@ -1,0 +1,10 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "holiznacc0-ocean-memory", "cover_ms": 25600,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Sabes con quién vas a vivir…", "pause": 0.05}, {"t": "antes de mudarte?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo, cada piso te enseña quién vive dentro."}]},
+    {"id": "ficha", "vo": [{"t": "Cada compañero tiene su ficha:", "pause": 0.08}, {"t": "edad, si estudia o trabaja, idiomas, intereses…", "pause": 0.1}, {"t": "y cómo es: si trabaja a turnos, si teletrabaja, si fuma."}]},
+    {"id": "piso", "vo": [{"t": "Así sabes con quién compartirás cocina, baño y mañanas."}]},
+    {"id": "convivencia", "vo": [{"t": "Más abajo, cómo se convive en el piso:", "pause": 0.08}, {"t": "fiestas, mascotas, visitas y limpieza."}]},
+    {"id": "compat", "vo": [{"t": "Y con tu perfil de convivencia,", "pause": 0.05}, {"t": "ves tu porcentaje de compatibilidad con cada uno."}]},
+    {"id": "cta", "vo": [{"t": "Míralo en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Qué dato miras tú primero?"}]}
+  ] }

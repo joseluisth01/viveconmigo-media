@@ -1,0 +1,314 @@
+{
+ "escritorio": {
+  "h1": [
+   32,
+   609,
+   788,
+   54
+  ],
+  "conoce": [
+   73,
+   1655,
+   706,
+   42
+  ],
+  "n:Silvia, 26": [
+   146,
+   2000,
+   78,
+   28
+  ],
+  "c:Silvia, 26": [
+   73,
+   1883,
+   225,
+   544
+  ],
+  "n:Alba, 26": [
+   391,
+   2000,
+   70,
+   28
+  ],
+  "c:Alba, 26": [
+   314,
+   1883,
+   225,
+   544
+  ],
+  "n:Elsa, 23": [
+   634,
+   2000,
+   66,
+   28
+  ],
+  "c:Elsa, 23": [
+   554,
+   1883,
+   225,
+   544
+  ],
+  "tu": [
+   73,
+   2443,
+   225,
+   262
+  ],
+  "t:trabaja a turnos": [
+   98,
+   2280,
+   103,
+   24
+  ],
+  "t:teletrabaja": [
+   339,
+   2320,
+   76,
+   24
+  ],
+  "t:deportista": [
+   579,
+   2325,
+   74,
+   24
+  ],
+  "conv": [
+   32,
+   3325,
+   788,
+   36
+  ],
+  "v:Fumar": null,
+  "v:Fiestas en casa": null,
+  "v:Mascotas": null,
+  "v:Visitas": null,
+  "v:Limpieza común": null,
+  "compat": [
+   897,
+   753,
+   322,
+   178
+  ],
+  "rows": [
+   [
+    "Fumar",
+    [
+     107,
+     3406,
+     108,
+     24
+    ]
+   ],
+   [
+    "Fiestas en casa",
+    [
+     501,
+     3406,
+     120,
+     24
+    ]
+   ],
+   [
+    "Mascotas",
+    [
+     501,
+     3497,
+     95,
+     24
+    ]
+   ],
+   [
+    "Visitas",
+    [
+     501,
+     3588,
+     119,
+     24
+    ]
+   ],
+   [
+    "Limpieza común",
+    [
+     501,
+     3679,
+     126,
+     24
+    ]
+   ]
+  ],
+  "loc": [
+   "Habitación amplia con escritorio en San Bernardo - Sevilla · Viveconmigo",
+   "Sevilla",
+   "San Bernardo, Sevilla",
+   "Más pisos en Sevilla",
+   "San Bernardo",
+   "San Bernardo",
+   "Pisos compartidos en Sevilla",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"Apartment\",\"name\":\"Habitación amplia c",
+   "self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n3:I[57121,[],\\\"\\\"]\\n4:I[74581,[],"
+  ],
+  "donde": [
+   32,
+   3921,
+   788,
+   36
+  ],
+  "H": 5532
+ },
+ "movil": {
+  "h1": [
+   20,
+   643,
+   350,
+   75
+  ],
+  "conoce": [
+   49,
+   2236,
+   292,
+   63
+  ],
+  "n:Silvia, 26": [
+   156,
+   2642,
+   78,
+   28
+  ],
+  "c:Silvia, 26": [
+   49,
+   2525,
+   292,
+   474
+  ],
+  "n:Alba, 26": [
+   160,
+   3132,
+   70,
+   28
+  ],
+  "c:Alba, 26": [
+   49,
+   3015,
+   292,
+   471
+  ],
+  "n:Elsa, 23": [
+   162,
+   3619,
+   66,
+   28
+  ],
+  "c:Elsa, 23": [
+   49,
+   3502,
+   292,
+   471
+  ],
+  "tu": [
+   49,
+   3989,
+   292,
+   262
+  ],
+  "t:trabaja a turnos": [
+   74,
+   2897,
+   103,
+   24
+  ],
+  "t:teletrabaja": [
+   74,
+   3412,
+   76,
+   24
+  ],
+  "t:deportista": [
+   74,
+   3899,
+   74,
+   24
+  ],
+  "conv": [
+   20,
+   4976,
+   350,
+   72
+  ],
+  "v:Fumar": null,
+  "v:Fiestas en casa": null,
+  "v:Mascotas": null,
+  "v:Visitas": null,
+  "v:Limpieza común": null,
+  "compat": [
+   49,
+   6568,
+   292,
+   178
+  ],
+  "rows": [
+   [
+    "Fumar",
+    [
+     95,
+     5093,
+     108,
+     24
+    ]
+   ],
+   [
+    "Fiestas en casa",
+    [
+     95,
+     5184,
+     120,
+     24
+    ]
+   ],
+   [
+    "Mascotas",
+    [
+     95,
+     5366,
+     95,
+     24
+    ]
+   ],
+   [
+    "Visitas",
+    [
+     95,
+     5548,
+     119,
+     24
+    ]
+   ],
+   [
+    "Limpieza común",
+    [
+     95,
+     5730,
+     126,
+     24
+    ]
+   ]
+  ],
+  "loc": [
+   "Habitación amplia con escritorio en San Bernardo - Sevilla · Viveconmigo",
+   "Sevilla",
+   "San Bernardo, Sevilla",
+   "Más pisos en Sevilla",
+   "San Bernardo",
+   "San Bernardo",
+   "Pisos compartidos en Sevilla",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"Apartment\",\"name\":\"Habitación amplia c",
+   "self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n3:I[57121,[],\\\"\\\"]\\n4:I[74581,[],"
+  ],
+  "donde": [
+   20,
+   5972,
+   350,
+   36
+  ],
+  "H": 9285
+ }
+}
