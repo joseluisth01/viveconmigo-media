@@ -1,0 +1,322 @@
+{
+ "movil-como": {
+  "y0": 5661,
+  "h": 1221,
+  "items": [
+   [
+    "El secreto",
+    149,
+    50,
+    92,
+    15
+   ],
+   [
+    "¿Cómo calculamos",
+    37,
+    88,
+    317,
+    44
+   ],
+   [
+    "la compatibilidad",
+    46,
+    128,
+    280,
+    44
+   ],
+   [
+    "?",
+    326,
+    128,
+    18,
+    44
+   ],
+   [
+    "No es magia. Es un algoritmo que pondera 7 dimensiones clave",
+    24,
+    184,
+    341,
+    68
+   ],
+   [
+    "25%",
+    41,
+    324,
+    46,
+    29
+   ],
+   [
+    "Horarios",
+    99,
+    331,
+    65,
+    20
+   ],
+   [
+    "A qué hora os acostáis, a qué hora os levantáis, si trabajái",
+    41,
+    360,
+    249,
+    37
+   ],
+   [
+    "20%",
+    41,
+    458,
+    48,
+    29
+   ],
+   [
+    "Limpieza",
+    101,
+    465,
+    68,
+    20
+   ],
+   [
+    "Tu nivel de orden y limpieza vs el de tus posibles compañero",
+    41,
+    494,
+    264,
+    37
+   ],
+   [
+    "15%",
+    41,
+    592,
+    42,
+    29
+   ],
+   [
+    "Hábitos",
+    95,
+    599,
+    59,
+    20
+   ],
+   [
+    "Fumar, beber, fiestas en casa, invitados con pernocta.",
+    41,
+    628,
+    290,
+    37
+   ],
+   [
+    "15%",
+    41,
+    726,
+    42,
+    29
+   ],
+   [
+    "Nivel de ruido",
+    95,
+    733,
+    106,
+    20
+   ],
+   [
+    "Si necesitas silencio absoluto o tienes vida sonora.",
+    41,
+    762,
+    282,
+    37
+   ],
+   [
+    "10%",
+    41,
+    860,
+    44,
+    29
+   ],
+   [
+    "Mascotas",
+    97,
+    867,
+    74,
+    20
+   ],
+   [
+    "Tienes mascota o te molestan las ajenas.",
+    41,
+    896,
+    271,
+    17
+   ],
+   [
+    "10%",
+    41,
+    974,
+    44,
+    29
+   ],
+   [
+    "Perfil similar",
+    97,
+    981,
+    95,
+    20
+   ],
+   [
+    "Estudios, profesión, intereses, idiomas comunes.",
+    41,
+    1010,
+    254,
+    37
+   ],
+   [
+    "5%",
+    41,
+    1108,
+    31,
+    29
+   ],
+   [
+    "Dieta y estilo",
+    84,
+    1115,
+    99,
+    20
+   ],
+   [
+    "Veganos, fitness, religión, factores extra.",
+    41,
+    1144,
+    270,
+    17
+   ]
+  ]
+ },
+ "movil-home": {
+  "y0": 3796,
+  "h": 1593,
+  "items": [
+   [
+    "Por qué acaban mal los pisos",
+    20,
+    50,
+    256,
+    15
+   ],
+   [
+    "Los pisos no fallan por el piso.",
+    20,
+    78,
+    300,
+    82
+   ],
+   [
+    "Fallan por la convivencia.",
+    20,
+    154,
+    193,
+    82
+   ],
+   [
+    "Nadie se va de un piso porque la cocina sea pequeña. Se va p",
+    20,
+    256,
+    334,
+    150
+   ],
+   [
+    "La limpieza, en concreto",
+    45,
+    475,
+    231,
+    25
+   ],
+   [
+    "No \"¿eres limpio?\" — todos dicen que sí. Preguntamos cómo os",
+    45,
+    514,
+    289,
+    68
+   ],
+   [
+    "El ruido real",
+    45,
+    635,
+    117,
+    25
+   ],
+   [
+    "Cruzamos si tienes el sueño ligero con si tu futuro compañer",
+    45,
+    674,
+    295,
+    68
+   ],
+   [
+    "El dinero del día a día",
+    45,
+    795,
+    203,
+    25
+   ],
+   [
+    "Bote común o cada uno lo suyo. Compartir comida o etiquetar ",
+    45,
+    834,
+    284,
+    68
+   ],
+   [
+    "La guerra del termostato",
+    45,
+    956,
+    235,
+    25
+   ],
+   [
+    "Friolero contra caluroso es un conflicto diario garantizado.",
+    45,
+    995,
+    281,
+    43
+   ],
+   [
+    "Cómo resolvéis los problemas",
+    45,
+    1091,
+    284,
+    25
+   ],
+   [
+    "Quien lo habla al momento con quien se lo calla todo es la r",
+    45,
+    1130,
+    283,
+    68
+   ],
+   [
+    "Tus líneas rojas",
+    45,
+    1251,
+    148,
+    25
+   ],
+   [
+    "Lo que no negocias. Si un piso las cruza, te avisamos — por ",
+    45,
+    1290,
+    289,
+    68
+   ],
+   [
+    "Crear mi perfil de convivencia",
+    48,
+    1439,
+    229,
+    20
+   ],
+   [
+    "Tú decides qué se enseña de ti y qué se queda en privado.",
+    20,
+    1496,
+    332,
+    37
+   ]
+  ]
+ }
+}

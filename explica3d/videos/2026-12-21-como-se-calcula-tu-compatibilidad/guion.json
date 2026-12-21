@@ -1,0 +1,9 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+11%", "music": "holiznacc0-toy-box", "cover_ms": 13600,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Cómo sabes si vas a encajar…", "pause": 0.05}, {"t": "con alguien que no conoces?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo lo ves en un porcentaje.", "pause": 0.08}, {"t": "Y no es magia."}]},
+    {"id": "torre", "vo": [{"t": "Compara vuestros horarios, la limpieza, los hábitos, el ruido, las mascotas,", "pause": 0.03}, {"t": "lo que tenéis en común…", "pause": 0.05}, {"t": "y hasta la dieta."}]},
+    {"id": "perfil", "vo": [{"t": "Tú rellenas tu perfil de convivencia", "pause": 0.03}, {"t": "y marcas tus líneas rojas: lo que no negocias."}]},
+    {"id": "pisos", "vo": [{"t": "Así, cada piso te dice cuánto encajas con quien ya vive dentro.", "pause": 0.08}, {"t": "Y si cruza una línea roja, te avisa."}]},
+    {"id": "cta", "vo": [{"t": "Haz tu perfil en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Cuál es tu línea roja?"}]}
+  ] }
