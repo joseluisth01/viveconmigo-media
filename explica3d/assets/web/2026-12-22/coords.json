@@ -1,0 +1,160 @@
+{
+ "movil": {
+  "touched": [
+   "Pamplona => ",
+   "Habitación exterior en Ensanche => Habitación exterior",
+   "Habitación exterior en Ensanche => Habitación exterior",
+   "Ensanche,  => ",
+   "Pamplona => ",
+   "Alquilo habitación en piso compartido de 4 habitaciones y 2 baños en Ensanche, P => Alquilo habitación en piso compartido de 4 habitaciones y 2 baños, . Queda una h",
+   "Bus a 5 minutos y carril bici hasta Universidad Pública de Navarra (UPNA). => Bus a 5 minutos y carril bici hasta Universidad Pública de (UPNA).",
+   "Ensanche => ",
+   "Pamplona => ",
+   "Pamplona => ",
+   "Habitación cerca de Universidad Pública de Navarra => Habitación cerca de Universidad Pública de ",
+   "Pamplona => ",
+   " · Ensanche => ",
+   "Pamplona => ",
+   "Habitación cerca de Universidad Pública de Navarra => Habitación cerca de Universidad Pública de ",
+   "Pamplona => ",
+   " · Ensanche => ",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"Apartment\",\"name\":\"Habitación exterior => {\"@context\":\"https://schema.org\",\"@type\":\"Apartment\",\"name\":\"Habitación exterior",
+   "self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n3:I[57121,[],\\\"\\\"]\\n4:I[74581,[], => self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n3:I[57121,[],\\\"\\\"]\\n4:I[74581,[],"
+  ],
+  "H": 6161,
+  "h1": [
+   20,
+   599,
+   350,
+   37
+  ],
+  "solicitar": [
+   49,
+   5743,
+   292,
+   52
+  ],
+  "visita": [
+   49,
+   5851,
+   292,
+   42
+  ],
+  "preguntar": [
+   49,
+   5901,
+   142,
+   42
+  ],
+  "guardar": [
+   199,
+   5901,
+   142,
+   42
+  ],
+  "sinpagos": [
+   49,
+   5803,
+   292,
+   36
+  ],
+  "precio": null,
+  "compat": [
+   69,
+   5561,
+   252,
+   16
+  ],
+  "conoce": [
+   49,
+   1614,
+   292,
+   63
+  ],
+  "convivencia": [
+   20,
+   4393,
+   350,
+   72
+  ]
+ },
+ "escritorio": {
+  "touched": [
+   "Pamplona => ",
+   "Habitación exterior en Ensanche => Habitación exterior",
+   "Habitación exterior en Ensanche => Habitación exterior",
+   "Ensanche,  => ",
+   "Pamplona => ",
+   "Alquilo habitación en piso compartido de 4 habitaciones y 2 baños en Ensanche, P => Alquilo habitación en piso compartido de 4 habitaciones y 2 baños, . Queda una h",
+   "Bus a 5 minutos y carril bici hasta Universidad Pública de Navarra (UPNA). => Bus a 5 minutos y carril bici hasta Universidad Pública de (UPNA).",
+   "Ensanche => ",
+   "Pamplona => ",
+   "Pamplona => ",
+   "Habitación cerca de Universidad Pública de Navarra => Habitación cerca de Universidad Pública de ",
+   "Pamplona => ",
+   " · Ensanche => ",
+   "Pamplona => ",
+   "Habitación cerca de Universidad Pública de Navarra => Habitación cerca de Universidad Pública de ",
+   "Pamplona => ",
+   " · Ensanche => ",
+   "{\"@context\":\"https://schema.org\",\"@type\":\"Apartment\",\"name\":\"Habitación exterior => {\"@context\":\"https://schema.org\",\"@type\":\"Apartment\",\"name\":\"Habitación exterior",
+   "self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n3:I[57121,[],\\\"\\\"]\\n4:I[74581,[], => self.__next_f.push([1,\"1:\\\"$Sreact.fragment\\\"\\n3:I[57121,[],\\\"\\\"]\\n4:I[74581,[],"
+  ],
+  "H": 3675,
+  "h1": [
+   32,
+   565,
+   788,
+   54
+  ],
+  "solicitar": [
+   897,
+   911,
+   322,
+   52
+  ],
+  "visita": [
+   897,
+   1001,
+   322,
+   42
+  ],
+  "preguntar": [
+   897,
+   1051,
+   157,
+   42
+  ],
+  "guardar": [
+   1062,
+   1051,
+   157,
+   42
+  ],
+  "sinpagos": [
+   897,
+   971,
+   322,
+   18
+  ],
+  "precio": null,
+  "compat": [
+   917,
+   729,
+   282,
+   16
+  ],
+  "conoce": [
+   73,
+   1331,
+   706,
+   42
+  ],
+  "convivencia": [
+   32,
+   3087,
+   788,
+   36
+  ]
+ }
+}

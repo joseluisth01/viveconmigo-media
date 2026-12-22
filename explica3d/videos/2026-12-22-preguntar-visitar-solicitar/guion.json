@@ -1,0 +1,10 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-ice-cream-with-you", "cover_ms": 13700,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Te encaja un piso…", "pause": 0.05}, {"t": "y no sabes cómo dar el paso?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo, cada piso tiene tres botones."}]},
+    {"id": "preguntar", "vo": [{"t": "¿Una duda?", "pause": 0.05}, {"t": "Pulsa Preguntar y habla por el chat, sin dar tu teléfono."}]},
+    {"id": "visita", "vo": [{"t": "¿Quieres verlo?", "pause": 0.05}, {"t": "Solicita visita, propón tus horarios y te confirman uno."}]},
+    {"id": "solicitar", "vo": [{"t": "¿Lo tienes claro?", "pause": 0.05}, {"t": "Solicita la habitación, sin pagos."}]},
+    {"id": "decide", "vo": [{"t": "Quien publica ve tu perfil y tu compatibilidad,", "pause": 0.05}, {"t": "y acepta o rechaza."}]},
+    {"id": "cta", "vo": [{"t": "Confirma tu email y empieza en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Qué preguntarías tú antes de ir a verlo?"}]}
+  ] }
