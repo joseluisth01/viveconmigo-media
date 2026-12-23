@@ -1,0 +1,10 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+11%", "music": "loyalty-frea-hug-convoy", "cover_ms": 10900,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Buscas habitación…", "pause": 0.05}, {"t": "y te pasas el día recargando la web por si sale algo?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo, entra en Buscar piso y pulsa Mapa."}]},
+    {"id": "mapa", "vo": [{"t": "Cada habitación, con su precio.", "pause": 0.1}, {"t": "Y la ubicación es aproximada: nunca el portal."}]},
+    {"id": "toca", "vo": [{"t": "Toca un precio y entras al piso…", "pause": 0.03}, {"t": "y ves quién vive dentro."}]},
+    {"id": "alerta", "vo": [{"t": "¿Hoy no hay nada?", "pause": 0.05}, {"t": "Marca tus filtros y pulsa Avisarme de nuevos pisos así."}]},
+    {"id": "aviso", "vo": [{"t": "Cuando entre uno que encaje, te avisamos.", "pause": 0.08}, {"t": "Sin estar mirando todo el día."}]},
+    {"id": "cta", "vo": [{"t": "Busca en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Cuánto pagas tú por tu habitación?"}]}
+  ] }
