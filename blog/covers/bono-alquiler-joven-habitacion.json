@@ -1,0 +1,16 @@
+{
+ "kicker": "Estudiantes · ayudas",
+ "title": "Hasta 200 €<br>*por tu cuarto*",
+ "sub": "La ayuda estatal al alquiler para jóvenes, explicada con números.",
+ "theme": "olive",
+ "svg": "<g stroke='#FAF7F2' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><path d='M20 600 H620' fill='none'/><rect x='70' y='120' width='280' height='360' rx='18' fill='#5b6843'/><path d='M110 180 H310 M110 225 H290 M110 270 H310 M110 315 H250' fill='none' stroke-width='5'/><rect x='110' y='360' width='120' height='70' rx='10' fill='#F3E3BF'/><path d='M135 395 l18 18 l36 -36' fill='none' stroke='#1F1B16' stroke-width='6'/><circle cx='440' cy='300' r='120' fill='#F3E3BF'/><circle cx='440' cy='300' r='92' fill='none' stroke='#1F1B16' stroke-width='5'/><path d='M478 248 a58 58 0 1 0 0 104' fill='none' stroke='#1F1B16' stroke-width='10'/><path d='M380 285 H460 M380 318 H452' fill='none' stroke='#1F1B16' stroke-width='9'/><path d='M200 600 V500 L290 440 L380 500 V600' fill='#F3E3BF'/><rect x='272' y='530' width='36' height='70' rx='4' fill='#5b6843'/><circle cx='510' cy='530' r='30' fill='#F3E3BF'/><circle cx='510' cy='530' r='10' fill='#6B7A4F'/><path d='M538 542 L612 572 M580 559 L572 580 M600 567 L592 588' fill='none' stroke-width='8'/></g>",
+ "cards": [
+  {
+   "x": -10,
+   "y": -30,
+   "t": "Ayuda al alquiler",
+   "small": "Habitación de 350 €/mes",
+   "pill": "200 €/mes ✓"
+  }
+ ]
+}
