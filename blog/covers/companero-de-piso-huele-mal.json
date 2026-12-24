@@ -1,0 +1,8 @@
+{
+ "kicker": "Convivencia · higiene",
+ "title": "Cuando el piso *huele mal*",
+ "sub": "Cómo hablarlo sin humillar a nadie y qué hacer si no cambia.",
+ "theme": "sand",
+ "svg": "<g stroke='#1F1B16' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><path d='M20 600 H620' fill='none'/><rect x='70' y='110' width='230' height='280' rx='14' fill='#FAF7F2'/><path d='M185 110 V390 M70 250 H300' fill='none'/><path d='M300 120 L370 150 V360 L300 390' fill='#F3E3BF'/><path d='M110 160 q20 -18 40 0 t40 0' fill='none' stroke='#6B7A4F' stroke-width='5'/><path d='M215 300 q20 -18 40 0 t40 0' fill='none' stroke='#6B7A4F' stroke-width='5'/><path d='M150 600 L130 440 H370 L350 600 Z' fill='#E58A6D'/><path d='M140 480 H360 M146 530 H354' fill='none' stroke-width='5'/><path d='M175 440 L190 400 L225 385 Q250 405 275 385 L310 400 L325 440' fill='#FAF7F2'/><path d='M220 360 q-18 -25 0 -50 t0 -50' fill='none' stroke='#C75B3C' stroke-width='7'/><path d='M260 365 q-18 -25 0 -50 t0 -50' fill='none' stroke='#C75B3C' stroke-width='7'/><path d='M300 360 q-18 -25 0 -50 t0 -50' fill='none' stroke='#C75B3C' stroke-width='7'/><rect x='450' y='380' width='90' height='220' rx='16' fill='#6B7A4F'/><rect x='470' y='330' width='50' height='50' rx='6' fill='#CFC6B8'/><rect x='485' y='305' width='40' height='26' rx='5' fill='#1F1B16'/><rect x='465' y='440' width='60' height='80' rx='8' fill='#FAF7F2'/><path d='M545 300 l40 -20 M548 318 l50 0 M545 336 l40 20' fill='none' stroke='#C75B3C' stroke-width='6'/></g>",
+ "cards": [{"x": 225, "y": -30, "t": "Grupo del piso", "small": "«¿Lavadora y ventilar los domingos?»", "pill": "Pactado ✓"}]
+}
