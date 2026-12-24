@@ -1,0 +1,9 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-love-train", "cover_ms": 17300,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Se queda libre una habitación en tu piso…", "pause": 0.05}, {"t": "y te toca elegir quién entra?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo la publicas tú,", "pause": 0.05}, {"t": "aunque no seas el propietario."}]},
+    {"id": "pasos", "vo": [{"t": "Creas tu perfil de convivencia", "pause": 0.05}, {"t": "y subes zona, precio, fotos y normas de la casa."}]},
+    {"id": "rojas", "vo": [{"t": "Marca tus líneas rojas: sin fumar, sin mascotas, sin fiestas.", "pause": 0.08}, {"t": "Quien las cruce, lo sabe antes."}]},
+    {"id": "solicitud", "vo": [{"t": "Y cuando te escriban,", "pause": 0.03}, {"t": "ves en qué encajáis y dónde chocaríais."}]},
+    {"id": "cta", "vo": [{"t": "Publica tu habitación gratis en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Qué norma de casa no negocias?"}]}
+  ] }
