@@ -1,0 +1,10 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+10%", "music": "loyalty-frea-go-to-the-picnic", "cover_ms": 13250,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Ves una habitación barata…", "pause": 0.05}, {"t": "y luego llegan las facturas?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo, cada piso te dice lo que pagas por tu habitación al mes,"}]},
+    {"id": "precio", "vo": [{"t": "si los gastos están incluidos y cuánto es la fianza."}]},
+    {"id": "facturas", "vo": [{"t": "Y la descripción te cuenta qué entra:", "pause": 0.05}, {"t": "luz, agua, gas e internet."}]},
+    {"id": "comunes", "vo": [{"t": "En la convivencia ves cómo se reparten los gastos comunes."}]},
+    {"id": "filtros", "vo": [{"t": "¿Lo quieres todo en un precio?", "pause": 0.08}, {"t": "En Buscar piso, marca Gastos incluidos y pon tu precio máximo."}]},
+    {"id": "cta", "vo": [{"t": "Sin sustos a fin de mes.", "pause": 0.1}, {"t": "Busca en Vive Conmigo punto es.", "pause": 0.12}, {"t": "¿Cuánto se te va en facturas?"}]}
+  ] }
