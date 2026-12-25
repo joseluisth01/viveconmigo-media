@@ -1,0 +1,8 @@
+{
+ "kicker": "Convivencia · cocina",
+ "title": "Cocina compartida, *sin broncas*",
+ "sub": "Normas, turnos y qué hacer con los platos sucios del fregadero.",
+ "theme": "terra",
+ "svg": "<path d='M30 595 H610' stroke='#FAF7F2' stroke-width='6' stroke-linecap='round'/><g stroke='#1F1B16' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><rect x='70' y='415' width='500' height='180' rx='10' fill='#A6462A'/><path d='M320 415 V595' fill='none'/><path d='M290 470 V520 M350 470 V520' fill='none' stroke-width='8'/><rect x='50' y='385' width='540' height='34' rx='8' fill='#F3E3BF'/><path d='M255 385 V255 Q255 210 300 210 H335 V245' fill='#FAF7F2' fill-opacity='0' /><rect x='245' y='370' width='24' height='18' rx='4' fill='#CFC6B8'/><ellipse cx='175' cy='372' rx='78' ry='16' fill='#FAF7F2'/><ellipse cx='175' cy='350' rx='72' ry='15' fill='#FAF7F2'/><ellipse cx='175' cy='329' rx='66' ry='14' fill='#FAF7F2'/><ellipse cx='175' cy='309' rx='60' ry='13' fill='#FAF7F2'/><path d='M150 306 q12 -8 24 0' fill='none' stroke='#C75B3C' stroke-width='5'/><rect x='118' y='230' width='40' height='70' rx='6' fill='#FAF7F2' transform='rotate(-14 138 265)'/><circle cx='445' cy='318' r='58' fill='#1F1B16'/><circle cx='445' cy='318' r='38' fill='#5E564C'/><path d='M492 290 L590 230' fill='none' stroke-width='14'/><rect x='470' y='358' width='80' height='28' rx='6' fill='#F3E3BF'/><rect x='470' y='358' width='80' height='11' rx='4' fill='#6B7A4F'/></g><g fill='none' stroke='#FAF7F2' stroke-width='5'><circle cx='215' cy='255' r='12'/><circle cx='238' cy='225' r='8'/><circle cx='205' cy='210' r='6'/></g>",
+ "cards": [{"x": 225, "y": -30, "t": "Grupo del piso", "small": "«¿Fregadero vacío antes de dormir?»", "pill": "Pactado ✓"}]
+}
