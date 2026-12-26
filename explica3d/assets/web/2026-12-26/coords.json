@@ -1,0 +1,9 @@
+{
+ "_nota": "px CSS. Escritorio 1280 px (capturas a 1.5x), móvil 390 px (2x). Sin sesión. Nombres de ciudad y barrio desenfocados, contador de pisos oculto.",
+ "como": {"hero": [160, 207, 960, 120], "conquien": [604, 378, 178, 21], "empezar": [483, 463, 172, 54], "titulo4": [96, 756, 1088, 48],
+   "paso1": [96, 861, 254, 315], "paso2": [374, 861, 254, 315], "paso3": [652, 861, 254, 315], "paso4": [930, 861, 254, 315],
+   "num1": [121, 885, 48, 48], "num4": [955, 885, 48, 48], "url": "https://vive-conmigo.es/como-funciona"},
+ "buscar": {"banner": [374, 580, 876, 120], "encajas": [486, 603, 640, 19], "crearPerfil": [396, 645, 133, 40], "card1img": [374, 726, 276, 208], "card2img": [672, 726, 276, 208], "card3img": [970, 726, 276, 208], "url": "https://vive-conmigo.es/buscar"},
+ "piso": {"companeros": [73, 1761, 706, 98], "cards": [72, 1986, 706, 540], "box": [866, 610, 380, 690], "compat": [897, 728, 322, 180], "solicitar": [897, 932, 322, 52], "visita": [897, 1022, 322, 42], "preguntar": [897, 1072, 157, 42], "url": "https://vive-conmigo.es/piso/(piso de muestra)"},
+ "movilComo": {"titulo4": [20, 816, 350, 80], "paso1": [45, 1041, 300, 28], "paso2": [45, 1306, 300, 28], "paso3": [45, 1571, 300, 28], "paso4": [45, 1813, 300, 28]}
+}

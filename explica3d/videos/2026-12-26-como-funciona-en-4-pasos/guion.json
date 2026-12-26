@@ -1,0 +1,10 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "monplaisir-red-hair-blue-sky", "cover_ms": 3450,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Vas a compartir piso y no sabes por dónde empezar?", "pause": 0.1}, {"t": "Cuatro pasos."}]},
+    {"id": "web", "vo": [{"t": "Vive Conmigo no solo te enseña habitaciones:", "pause": 0.05}, {"t": "también con quién vas a vivir."}]},
+    {"id": "paso1", "vo": [{"t": "Uno: crea tu cuenta, confirma tu email", "pause": 0.05}, {"t": "y rellena tu perfil de convivencia."}]},
+    {"id": "paso2", "vo": [{"t": "Dos: busca piso y mira cuánto encajas con quienes ya viven allí."}]},
+    {"id": "paso3", "vo": [{"t": "Tres: conoce a tus futuros compis:", "pause": 0.05}, {"t": "su edad, si estudian o trabajan, sus horarios."}]},
+    {"id": "paso4", "vo": [{"t": "Cuatro: escribe a quien lo publica y pide visita,", "pause": 0.05}, {"t": "todo desde la web."}]},
+    {"id": "cta", "vo": [{"t": "Empieza gratis en Vive Conmigo punto es.", "pause": 0.12}, {"t": "¿Qué es lo primero que miras de tus compis?"}]}
+  ] }
