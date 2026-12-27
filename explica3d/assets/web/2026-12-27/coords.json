@@ -1,0 +1,224 @@
+{
+ "_nota": "px CSS dentro de cada recorte. Móvil 390 px (2x), escritorio 1280 px (1.5x). Sin sesión, cookies rechazadas. y0 = desde dónde empieza el recorte en la página.",
+ "movil-top": {
+  "y0": 0,
+  "url": "https://vive-conmigo.es/"
+ },
+ "movil-rojas": {
+  "y0": 4700,
+  "url": "https://vive-conmigo.es/"
+ },
+ "movil-faq": {
+  "y0": 7100,
+  "url": "https://vive-conmigo.es/como-funciona (FAQ «¿Qué pasa con mis datos?» abierta)"
+ },
+ "escritorio-top": {
+  "y0": 0
+ },
+ "escritorio-rojas": {
+  "y0": 2950
+ },
+ "escritorio-faq": {
+  "y0": 4540
+ },
+ "raw-movil-home": {
+  "Ves quién vive antes de escribir": [
+   86,
+   575,
+   217,
+   20
+  ],
+  "Chat sin dar tu teléfono": [
+   112,
+   602,
+   165,
+   20
+  ],
+  "Ubicación aproximada, nunca tu portal": [
+   65,
+   630,
+   259,
+   20
+  ],
+  "Gratis y sin comisiones": [
+   113,
+   657,
+   164,
+   20
+  ],
+  "No busques solo un piso.": [
+   20,
+   192,
+   350,
+   119
+  ],
+  "Tus líneas rojas": [
+   45,
+   5119,
+   300,
+   28
+  ],
+  "Lo que no negocias": [
+   45,
+   5157,
+   300,
+   73
+  ],
+  "Crear mi perfil de convivencia": [
+   20,
+   5292,
+   285,
+   52
+  ],
+  "Tú decides qué se enseña": [
+   20,
+   5364,
+   350,
+   40
+  ],
+  "Preguntas frecuentes": [
+   20,
+   12783,
+   194,
+   16
+  ]
+ },
+ "raw-movil-faq": {
+  "¿Qué pasa con mis datos?": [
+   41,
+   7969,
+   200,
+   24
+  ],
+  "Tu perfil de convivencia solo lo ven": [
+   41,
+   8007,
+   308,
+   91
+  ],
+  "Preguntas frecuentes": [
+   98,
+   7152,
+   194,
+   16
+  ],
+  "Todo lo que te preguntas": [
+   20,
+   7192,
+   350,
+   80
+  ],
+  "¿Es gratis para buscar piso?": [
+   41,
+   7335,
+   215,
+   24
+  ],
+  "¿Funciona fuera de España?": [
+   41,
+   7887,
+   215,
+   24
+  ]
+ },
+ "raw-escritorio-home": {
+  "Ves quién vive antes de escribir": [
+   207,
+   663,
+   217,
+   20
+  ],
+  "Chat sin dar tu teléfono": [
+   445,
+   663,
+   165,
+   20
+  ],
+  "Ubicación aproximada, nunca tu portal": [
+   630,
+   663,
+   259,
+   20
+  ],
+  "Gratis y sin comisiones": [
+   909,
+   663,
+   164,
+   20
+  ],
+  "No busques solo un piso.": [
+   64,
+   223,
+   1152,
+   198
+  ],
+  "Tus líneas rojas": [
+   871,
+   3228,
+   348,
+   28
+  ],
+  "Lo que no negocias": [
+   871,
+   3266,
+   348,
+   73
+  ],
+  "Crear mi perfil de convivencia": [
+   32,
+   3404,
+   285,
+   52
+  ],
+  "Tú decides qué se enseña": [
+   337,
+   3420,
+   390,
+   20
+  ],
+  "Preguntas frecuentes": [
+   32,
+   7109,
+   194,
+   16
+  ]
+ },
+ "raw-escritorio-faq": {
+  "¿Qué pasa con mis datos?": [
+   309,
+   5295,
+   200,
+   24
+  ],
+  "Tu perfil de convivencia solo lo ven": [
+   309,
+   5333,
+   662,
+   46
+  ],
+  "Preguntas frecuentes": [
+   543,
+   4570,
+   194,
+   16
+  ],
+  "Todo lo que te preguntas": [
+   288,
+   4610,
+   704,
+   48
+  ],
+  "¿Es gratis para buscar piso?": [
+   309,
+   4721,
+   215,
+   24
+  ],
+  "¿Funciona fuera de España?": [
+   309,
+   5213,
+   215,
+   24
+  ]
+ }
+}

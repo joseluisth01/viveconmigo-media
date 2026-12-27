@@ -1,0 +1,9 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+10%", "music": "loyalty-frea-yippee", "cover_ms": 2950,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Te da corte contar tu vida a desconocidos…", "pause": 0.05}, {"t": "solo para buscar piso?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo, tú decides qué se enseña de ti y qué se queda en privado."}]},
+    {"id": "perfil", "vo": [{"t": "Tu perfil de convivencia solo lo ven los dueños cuando solicitas su piso,", "pause": 0.05}, {"t": "y tus compis al entrar."}]},
+    {"id": "chat", "vo": [{"t": "Hablas por el chat sin dar tu teléfono,", "pause": 0.05}, {"t": "y la ubicación es aproximada: nunca tu portal."}]},
+    {"id": "rojas", "vo": [{"t": "Y marca tus líneas rojas:", "pause": 0.05}, {"t": "si un piso las cruza, te avisamos."}]},
+    {"id": "cta", "vo": [{"t": "Crea tu perfil en Vive Conmigo punto es.", "pause": 0.12}, {"t": "¿Qué dato tuyo no enseñarías nunca?"}]}
+  ] }
