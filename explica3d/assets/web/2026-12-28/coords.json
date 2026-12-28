@@ -1,0 +1,440 @@
+{
+ "escritorio-tablon-todos": {
+  "Publicar mi anuncio": [
+   1053,
+   243,
+   195,
+   40
+  ],
+  "Todos": [
+   53,
+   450,
+   64,
+   34
+  ],
+  "Buscan habitación": [
+   125,
+   450,
+   139,
+   34
+  ],
+  "Tienen hueco": [
+   272,
+   450,
+   110,
+   34
+  ],
+  "Gente que busca gente": [
+   32,
+   151,
+   997,
+   48
+  ],
+  "Rellena tu perfil y verás tu % con cada persona": [
+   53,
+   557,
+   1174,
+   20
+  ],
+  "cards": [],
+  "steps": [
+   [
+    "Publica gratis lo qu",
+    93,
+    332,
+    319,
+    44
+   ],
+   [
+    "Habla por el chat de",
+    502,
+    332,
+    319,
+    44
+   ],
+   [
+    "Quedad, conoceos y c",
+    912,
+    332,
+    280,
+    24
+   ]
+  ],
+  "H": 2256
+ },
+ "escritorio-tablon-hueco": {
+  "Publicar mi anuncio": [
+   1053,
+   243,
+   195,
+   40
+  ],
+  "Todos": [
+   53,
+   450,
+   64,
+   34
+  ],
+  "Buscan habitación": [
+   125,
+   450,
+   139,
+   34
+  ],
+  "Tienen hueco": [
+   272,
+   450,
+   110,
+   34
+  ],
+  "Gente que busca gente": [
+   32,
+   151,
+   997,
+   48
+  ],
+  "Rellena tu perfil y verás tu % con cada persona": [
+   895,
+   557,
+   332,
+   20
+  ],
+  "cards": [],
+  "steps": [
+   [
+    "Publica gratis lo qu",
+    93,
+    332,
+    319,
+    44
+   ],
+   [
+    "Habla por el chat de",
+    502,
+    332,
+    319,
+    44
+   ],
+   [
+    "Quedad, conoceos y c",
+    912,
+    332,
+    280,
+    24
+   ]
+  ],
+  "H": 2256
+ },
+ "escritorio-anuncio": {
+  "Cómo convive": [
+   129,
+   844,
+   630,
+   32
+  ],
+  "Trabaja": [
+   129,
+   888,
+   95,
+   32
+  ],
+  "No fuma": [
+   232,
+   888,
+   102,
+   32
+  ],
+  "Madruga": [
+   343,
+   888,
+   105,
+   32
+  ],
+  "Le gusta el orden": [
+   456,
+   888,
+   161,
+   32
+  ],
+  "Escribir a Claudia": [
+   849,
+   250,
+   310,
+   52
+  ],
+  "Por el chat de Vive Conmigo, sin dar tu teléfono.": [
+   849,
+   310,
+   310,
+   16
+  ],
+  "¿Cuándo se puede ver el piso?": [
+   849,
+   342,
+   310,
+   38
+  ],
+  "¿Qué gastos hay al mes?": [
+   849,
+   388,
+   310,
+   38
+  ],
+  "SU PISO EN VIVE CONMIGO": [
+   237,
+   746,
+   306,
+   16
+  ],
+  "Ver su perfil completo": [
+   129,
+   976,
+   166,
+   20
+  ],
+  "Claudia, 28": [
+   225,
+   202,
+   198,
+   30
+  ],
+  "TIENE HUECO EN SU PISO": [
+   225,
+   178,
+   195,
+   21
+  ],
+  "Rellena tu perfil de convivencia para ver cuánto encajáis": [
+   849,
+   166,
+   310,
+   64
+  ],
+  "pisoBox": [
+   129,
+   732,
+   630,
+   88
+  ],
+  "H": 1110
+ },
+ "movil-tablon-todos": {
+  "Publicar mi anuncio": [
+   20,
+   383,
+   350,
+   40
+  ],
+  "Todos": [
+   41,
+   766,
+   64,
+   34
+  ],
+  "Buscan habitación": [
+   113,
+   766,
+   139,
+   34
+  ],
+  "Tienen hueco": [
+   41,
+   807,
+   110,
+   34
+  ],
+  "Gente que busca gente": [
+   20,
+   151,
+   350,
+   76
+  ],
+  "Rellena tu perfil y verás tu % con cada persona": [
+   41,
+   1156,
+   308,
+   72
+  ],
+  "cards": [],
+  "steps": [
+   [
+    "Publica gratis lo qu",
+    81,
+    472,
+    272,
+    44
+   ],
+   [
+    "Habla por el chat de",
+    81,
+    562,
+    272,
+    44
+   ],
+   [
+    "Quedad, conoceos y c",
+    81,
+    652,
+    272,
+    44
+   ]
+  ],
+  "H": 5843
+ },
+ "movil-tablon-hueco": {
+  "Publicar mi anuncio": [
+   20,
+   383,
+   350,
+   40
+  ],
+  "Todos": [
+   41,
+   766,
+   64,
+   34
+  ],
+  "Buscan habitación": [
+   113,
+   766,
+   139,
+   34
+  ],
+  "Tienen hueco": [
+   41,
+   807,
+   110,
+   34
+  ],
+  "Gente que busca gente": [
+   20,
+   151,
+   350,
+   76
+  ],
+  "Rellena tu perfil y verás tu % con cada persona": [
+   41,
+   1188,
+   308,
+   40
+  ],
+  "cards": [],
+  "steps": [
+   [
+    "Publica gratis lo qu",
+    81,
+    472,
+    272,
+    44
+   ],
+   [
+    "Habla por el chat de",
+    81,
+    562,
+    272,
+    44
+   ],
+   [
+    "Quedad, conoceos y c",
+    81,
+    652,
+    272,
+    44
+   ]
+  ],
+  "H": 5875
+ },
+ "movil-anuncio": {
+  "Cómo convive": [
+   45,
+   1044,
+   451,
+   32
+  ],
+  "Trabaja": [
+   45,
+   1088,
+   95,
+   32
+  ],
+  "No fuma": [
+   148,
+   1088,
+   102,
+   32
+  ],
+  "Madruga": [
+   259,
+   1088,
+   105,
+   32
+  ],
+  "Le gusta el orden": [
+   45,
+   1128,
+   161,
+   32
+  ],
+  "Escribir a Claudia": [
+   45,
+   1383,
+   451,
+   52
+  ],
+  "Por el chat de Vive Conmigo, sin dar tu teléfono.": [
+   45,
+   1443,
+   451,
+   16
+  ],
+  "¿Cuándo se puede ver el piso?": [
+   45,
+   1475,
+   451,
+   38
+  ],
+  "¿Qué gastos hay al mes?": [
+   45,
+   1521,
+   451,
+   38
+  ],
+  "SU PISO EN VIVE CONMIGO": [
+   153,
+   928,
+   295,
+   16
+  ],
+  "Ver su perfil completo": [
+   45,
+   1216,
+   166,
+   20
+  ],
+  "Claudia, 28": [
+   141,
+   194,
+   198,
+   30
+  ],
+  "TIENE HUECO EN SU PISO": [
+   141,
+   170,
+   195,
+   21
+  ],
+  "Rellena tu perfil de convivencia para ver cuánto encajáis": [
+   45,
+   1319,
+   451,
+   44
+  ],
+  "pisoBox": [
+   45,
+   916,
+   451,
+   104
+  ],
+  "H": 1708
+ }
+}

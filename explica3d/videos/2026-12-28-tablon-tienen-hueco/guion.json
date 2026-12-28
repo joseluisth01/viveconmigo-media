@@ -1,0 +1,9 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-sweet-sun", "cover_ms": 3300,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Buscas piso…", "pause": 0.05}, {"t": "y solo ves fotos de habitaciones vacías?"}]},
+    {"id": "tablon", "vo": [{"t": "En el tablón de Vive Conmigo ves personas:", "pause": 0.1}, {"t": "quien busca habitación", "pause": 0.05}, {"t": "y quien tiene un hueco en su piso."}]},
+    {"id": "ficha", "vo": [{"t": "Cada anuncio cuenta cómo convive:", "pause": 0.05}, {"t": "si trabaja, si fuma, si madruga."}]},
+    {"id": "hueco", "vo": [{"t": "Si tiene hueco, ves su piso", "pause": 0.03}, {"t": "y quién vive en él."}]},
+    {"id": "chat", "vo": [{"t": "Le escribes por el chat, sin dar tu teléfono,", "pause": 0.08}, {"t": "o con una pregunta rápida."}]},
+    {"id": "cta", "vo": [{"t": "O publica tu anuncio gratis y que te escriban a ti,", "pause": 0.05}, {"t": "en Vive Conmigo punto es.", "pause": 0.12}, {"t": "¿Qué pondrías tú en el tuyo?"}]}
+  ] }
