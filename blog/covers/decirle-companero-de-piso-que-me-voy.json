@@ -1,0 +1,16 @@
+{
+ "kicker": "Convivencia · despedidas",
+ "title": "Me voy <br>*del piso*",
+ "sub": "Cómo decírselo a tus compañeros sin dejarles tirados ni crear mal rollo.",
+ "theme": "olive",
+ "svg": "<g stroke='#FAF7F2' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><path d='M20 584 H620' fill='none'/><path d='M222 214 H322 a20 20 0 0 1 20 20 V274 a20 20 0 0 1 -20 20 H246 L214 318 L222 294 a20 20 0 0 1 -20 -20 V234 a20 20 0 0 1 20 -20 Z' fill='#FAF7F2'/><circle cx='236' cy='254' r='8' fill='#1F1B16' stroke='none'/><circle cx='268' cy='254' r='8' fill='#1F1B16' stroke='none'/><circle cx='300' cy='254' r='8' fill='#1F1B16' stroke='none'/><circle cx='150' cy='330' r='48' fill='#E58A6D'/><path d='M122 326 q6 -5 12 0 M166 326 q6 -5 12 0' fill='none' stroke='#1F1B16' stroke-width='5'/><path d='M136 350 q14 10 28 0' fill='none' stroke='#1F1B16' stroke-width='5'/><path d='M60 584 V470 a90 90 0 0 1 180 0 V584' fill='#F3E3BF'/><path d='M118 386 L150 430 L182 386' fill='none' stroke='#5b6843'/><rect x='360' y='392' width='240' height='192' rx='10' fill='#F3E3BF'/><path d='M360 392 L330 350 H470 L480 392 M600 392 L630 350 H490 L480 392' fill='#5b6843'/><path d='M480 392 V584' fill='none' stroke='#E58A6D' stroke-width='14'/><path d='M400 450 H450 M400 478 H440' fill='none' stroke='#5b6843' stroke-width='5'/><circle cx='520' cy='240' r='30' fill='#E58A6D'/><circle cx='520' cy='240' r='10' fill='#5b6843'/><path d='M520 270 V330 M520 300 H542 M520 318 H536' fill='none'/></g>",
+ "cards": [
+  {
+   "x": -10,
+   "y": -55,
+   "t": "Grupo del piso",
+   "small": "«Me voy el 31 de enero, yo busco sustituto»",
+   "pill": "Avisados ✓"
+  }
+ ]
+}
