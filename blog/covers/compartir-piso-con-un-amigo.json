@@ -1,0 +1,16 @@
+{
+ "kicker": "Convivencia · amigos",
+ "title": "Vivir con *tu amigo*",
+ "sub": "Cómo compartir piso con un amigo sin que la amistad salga perdiendo.",
+ "theme": "sand",
+ "svg": "<g stroke='#1F1B16' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><path d='M20 590 H620' fill='none'/><path d='M90 590 V300 L320 130 L550 300 V590' fill='#FAF7F2'/><path d='M60 318 L320 110 L580 318' fill='none' stroke-width='8'/><rect x='130' y='250' width='90' height='80' rx='8' fill='#F3E3BF'/><path d='M175 250 V330 M130 290 H220' fill='none' stroke-width='5'/><rect x='420' y='250' width='90' height='80' rx='8' fill='#F3E3BF'/><path d='M465 250 V330 M420 290 H510' fill='none' stroke-width='5'/><circle cx='245' cy='460' r='42' fill='#E58A6D'/><path d='M226 456 q6 -5 12 0 M252 456 q6 -5 12 0' fill='none' stroke-width='5'/><path d='M230 476 q15 11 30 0' fill='none' stroke-width='5'/><path d='M165 590 V560 a80 70 0 0 1 160 0 V590' fill='#C75B3C'/><circle cx='395' cy='460' r='42' fill='#F3E3BF'/><path d='M376 456 q6 -5 12 0 M402 456 q6 -5 12 0' fill='none' stroke-width='5'/><path d='M380 476 q15 11 30 0' fill='none' stroke-width='5'/><path d='M315 590 V560 a80 70 0 0 1 160 0 V590' fill='#6B7A4F'/><path d='M320 372 c-10 -19 -38 -10 -29 10 c6 13 29 28 29 28 c0 0 23 -15 29 -28 c9 -20 -19 -29 -29 -10 Z' fill='#C75B3C'/></g>",
+ "cards": [
+  {
+   "x": 250,
+   "y": 120,
+   "t": "Nosotros dos",
+   "small": "«¿Pactamos normas antes de mudarnos?»",
+   "pill": "Hecho ✓"
+  }
+ ]
+}
