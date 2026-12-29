@@ -1,0 +1,93 @@
+{
+ "_nota": "px CSS. movil-top: y desde 0 de la p\u00e1gina. movil-afin-N: y = p\u00e1gina - 2100 (0 nada, 1 edad 20-26, 2 + Cine y series, 3 + Running, 4 + Trabajador). escritorio-afin: 1280 css, y = p\u00e1gina - 2100.",
+ "top": {
+  "filtrosBtn": [
+   271,
+   670,
+   99,
+   34
+  ],
+  "lema": [
+   20,
+   195,
+   350,
+   30
+  ]
+ },
+ "afin": {
+  "afin": [
+   43,
+   115,
+   304,
+   66
+  ],
+  "lema": [
+   43,
+   185,
+   304,
+   24
+  ],
+  "edadH": [
+   43,
+   485,
+   304,
+   17
+  ],
+  "ocupH": [
+   43,
+   403,
+   304,
+   17
+  ],
+  "intH": [
+   43,
+   697,
+   304,
+   17
+  ],
+  "trab": [
+   238,
+   431,
+   92,
+   34
+  ],
+  "cine": [
+   43,
+   804,
+   106,
+   34
+  ],
+  "run": [
+   157,
+   725,
+   76,
+   34
+  ],
+  "ordH": [
+   43,
+   1040,
+   304,
+   17
+  ],
+  "edadMin": [
+   43,
+   513,
+   136,
+   42
+  ],
+  "edadMax": [
+   211,
+   513,
+   136,
+   42
+  ]
+ },
+ "escritorio": {
+  "afin": [
+   55,
+   57,
+   264,
+   66
+  ]
+ }
+}
