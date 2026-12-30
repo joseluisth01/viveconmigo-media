@@ -1,0 +1,5 @@
+{
+ "_nota": "px CSS. Escritorio 1280 px (1.5x, recorte 0-1800), móvil 390 px (2x, recorte 0-2600). Sin sesión, cookies rechazadas. Placeholder del buscador (nombres de ciudad) desenfocado.",
+ "escritorio-portada": {"url": "https://vive-conmigo.es/", "tuyos": [556, 322, 464, 104], "sub": [320, 452, 640, 92], "antes": [207, 663, 217, 20], "gratis": [909, 663, 164, 20], "ejemplo": [116, 744, 1048, 226], "ejLbl": [1040, 754, 112, 20], "pasos": [32, 1586, 1216, 180]},
+ "movil-portada": {"url": "https://vive-conmigo.es/", "titulo": [20, 192, 350, 119], "sub": [21, 338, 304, 46], "ejemplo": [20, 725, 350, 200], "pasos": [20, 2043, 350, 520]}
+}

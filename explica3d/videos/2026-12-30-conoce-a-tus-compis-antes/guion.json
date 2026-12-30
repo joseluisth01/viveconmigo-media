@@ -1,0 +1,9 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-ice-cream-with-you", "cover_ms": 13900,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Primero firmas el piso…", "pause": 0.05}, {"t": "y luego descubres con quién vives?"}]},
+    {"id": "web", "vo": [{"t": "Vive Conmigo le da la vuelta:", "pause": 0.1}, {"t": "pisos compartidos donde conoces a tus compañeros", "pause": 0.03}, {"t": "antes de entrar a vivir."}]},
+    {"id": "gente", "vo": [{"t": "En cada piso ves quién vive:", "pause": 0.08}, {"t": "su edad, si estudia o trabaja,", "pause": 0.05}, {"t": "sus hábitos y sus gustos."}]},
+    {"id": "encaje", "vo": [{"t": "Rellenas tu perfil de convivencia", "pause": 0.03}, {"t": "y ves cuánto encajas con ellos."}]},
+    {"id": "piso", "vo": [{"t": "Entra en buscar piso, abre uno", "pause": 0.05}, {"t": "y mira a tus posibles compañeros antes de escribir."}]},
+    {"id": "cta", "vo": [{"t": "Es gratis, en Vive Conmigo punto es.", "pause": 0.12}, {"t": "¿Qué te gustaría saber de tus compis antes de entrar?"}]}
+  ] }
