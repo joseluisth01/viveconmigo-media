@@ -1,0 +1,16 @@
+{
+ "kicker": "Estudiantes · alquiler",
+ "title": "Alquilar *sin nómina*",
+ "sub": "Cómo conseguir habitación siendo estudiante: aval, beca y los papeles que convencen.",
+ "theme": "terra",
+ "svg": "<g stroke='#FAF7F2' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><path d='M30 590 H610' fill='none'/><rect x='150' y='170' width='230' height='290' rx='10' fill='#FAF7F2' transform='rotate(-8 265 315)'/><rect x='210' y='150' width='230' height='300' rx='10' fill='#F3E3BF'/><path d='M245 205 H405 M245 245 H405 M245 285 H360 M245 325 H390' fill='none' stroke='#A6462A' stroke-width='6'/><text x='325' y='192' text-anchor='middle' font-family='Georgia,serif' font-size='26' font-weight='700' fill='#A6462A' stroke='none'>MATRÍCULA</text><path d='M90 590 V330 a14 14 0 0 1 14 -14 H220 l26 34 H530 a14 14 0 0 1 14 14 V590 Z' fill='#A6462A'/><path d='M90 590 L130 400 H580 L544 590 Z' fill='#C75B3C'/><circle cx='520' cy='250' r='34' fill='none' stroke='#F3E3BF' stroke-width='8'/><path d='M545 273 L600 328 M575 303 l18 -18 M590 318 l14 -14' fill='none' stroke='#F3E3BF' stroke-width='8'/><text x='200' y='530' text-anchor='middle' font-family='Georgia,serif' font-size='58' font-weight='700' fill='#F3E3BF' stroke='none'>€</text></g>",
+ "cards": [
+  {
+   "x": 270,
+   "y": 380,
+   "t": "Mensaje al casero",
+   "small": "«Sin nómina, pero con aval y beca»",
+   "pill": "Te la reservo ✓"
+  }
+ ]
+}
