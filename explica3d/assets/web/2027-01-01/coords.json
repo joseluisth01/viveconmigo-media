@@ -1,0 +1,6 @@
+{
+ "_nota": "px CSS, capturas del 01/01/2027 sin sesión, cookies rechazadas. Línea «Perfiles verificados» desenfocada (aún no existe). escritorio-matching: portada 1280 px a 1.5x, recorte y 1900-3500. movil-compat: portada 390 px a 2x, recorte y 3380-3800. movil-rojas: recorte y 5080-5420.",
+ "escritorio-matching": {"url": "https://vive-conmigo.es/", "card": [703, 138, 545, 412], "pct": [735, 198, 481, 79], "encaje": [735, 287, 481, 23], "b0": [735, 334, 481, 36], "b1": [735, 384, 481, 36], "b2": [735, 434, 481, 36], "b3": [735, 484, 481, 36], "rojas": [843, 1300, 405, 168], "crear": [32, 1504, 285, 52]},
+ "movil-compat": {"card": [20, 23, 350, 383], "pct": [44, 75, 302, 66], "b0": [44, 197, 302, 36], "b1": [44, 247, 302, 36], "b2": [44, 297, 302, 36], "b3": [44, 347, 302, 36]},
+ "movil-rojas": {"rojas": [21, 15, 349, 160], "crear": [20, 212, 285, 52], "decides": [20, 284, 350, 40]}
+}

@@ -1,0 +1,9 @@
+{ "voice": "es-ES-ElviraNeural", "rate": "+10%", "music": "loyalty-frea-hug-convoy", "cover_ms": 2950,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Un piso te encaja al 92 %…", "pause": 0.05}, {"t": "pero en qué?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo no ves solo un número:", "pause": 0.08}, {"t": "ves en qué encajáis, punto por punto."}]},
+    {"id": "desglose", "vo": [{"t": "Horarios, estilo de vida, limpieza, mascotas y visitas."}]},
+    {"id": "perfil", "vo": [{"t": "Tú rellenas tu perfil de convivencia:", "pause": 0.05}, {"t": "unas preguntas rápidas para empezar", "pause": 0.03}, {"t": "y más si quieres afinar."}]},
+    {"id": "importa", "vo": [{"t": "Marcas qué te importa más", "pause": 0.08}, {"t": "y tus líneas rojas: si un piso las cruza, te avisamos."}]},
+    {"id": "cta", "vo": [{"t": "Haz tu perfil en Vive Conmigo punto es.", "pause": 0.12}, {"t": "¿Qué es lo que más te importa en un compi?"}]}
+  ] }
