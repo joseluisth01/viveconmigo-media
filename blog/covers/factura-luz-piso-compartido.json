@@ -1,0 +1,16 @@
+{
+ "kicker": "Convivencia · gastos",
+ "title": "La factura <br>*de la luz*",
+ "sub": "Cómo repartirla en un piso compartido: titular, radiadores y quién paga el extra.",
+ "theme": "olive",
+ "svg": "<g stroke='#FAF7F2' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><path d='M20 590 H620' fill='none'/><path d='M260 110 M200 250 a110 110 0 1 1 180 85 c-14 12 -22 28 -22 46 V410 H262 V381 c0 -18 -8 -34 -22 -46 a110 110 0 0 1 -40 -85 Z' fill='#F3E3BF'/><path d='M262 410 H358 V440 H262 Z M272 440 H348 V466 a14 14 0 0 1 -14 14 H286 a14 14 0 0 1 -14 -14 Z' fill='#CFC6B8'/><path d='M280 380 V300 l30 -30 l30 30 V380' fill='none' stroke='#5b6843' stroke-width='6'/><path d='M440 140 l22 -22 M140 250 H110 M480 250 H510' fill='none' stroke='#F3E3BF' stroke-width='8'/><rect x='430' y='400' width='140' height='150' rx='18' fill='#FAF7F2'/><rect x='452' y='422' width='96' height='46' rx='6' fill='#5b6843' stroke='none'/><text x='500' y='455' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='#F3E3BF' stroke='none'>kWh</text><circle cx='478' cy='510' r='9' fill='#1F1B16' stroke='none'/><circle cx='522' cy='510' r='9' fill='#1F1B16' stroke='none'/><path d='M500 550 V590' fill='none'/><circle cx='130' cy='500' r='56' fill='#E58A6D'/><text x='130' y='522' text-anchor='middle' font-family='Georgia,serif' font-size='62' font-weight='700' fill='#FAF7F2' stroke='none'>€</text></g>",
+ "cards": [
+  {
+   "x": -10,
+   "y": -40,
+   "t": "Grupo del piso",
+   "small": "«Luz: 140 € · radiador +20 €»",
+   "pill": "Repartida ✓"
+  }
+ ]
+}
