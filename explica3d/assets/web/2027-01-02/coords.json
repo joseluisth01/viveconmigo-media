@@ -1,0 +1,117 @@
+{
+ "_nota": "px CSS. M\u00f3vil 390 (2x), escritorio 1280 (1.5x). Sin sesi\u00f3n. Piso de muestra; barrio y ciudad quitados, nombre de quien publica desenfocado, mapa y carrusel ocultos.",
+ "movilTop": {
+  "h1": [
+   20,
+   643,
+   350,
+   37
+  ],
+  "conoce": [
+   49,
+   2314,
+   292,
+   63
+  ],
+  "blanca": [
+   150,
+   2720,
+   89,
+   28
+  ]
+ },
+ "movilAccion": {
+  "compat": [
+   69,
+   376,
+   252,
+   16
+  ],
+  "vercompat": [
+   69,
+   472,
+   252,
+   42
+  ],
+  "solicitar": [
+   49,
+   558,
+   292,
+   52
+  ],
+  "sinpagos": [
+   49,
+   618,
+   292,
+   36
+  ],
+  "visita": [
+   49,
+   666,
+   292,
+   42
+  ],
+  "preguntar": [
+   49,
+   716,
+   142,
+   42
+  ],
+  "publicado": [
+   49,
+   863,
+   92,
+   20
+  ]
+ },
+ "escritorio": {
+  "h1": [
+   32,
+   609,
+   788,
+   54
+  ],
+  "compat": [
+   917,
+   750,
+   282,
+   16
+  ],
+  "vercompat": [
+   917,
+   846,
+   282,
+   42
+  ],
+  "solicitar": [
+   897,
+   932,
+   322,
+   52
+  ],
+  "sinpagos": [
+   897,
+   992,
+   322,
+   18
+  ],
+  "visita": [
+   897,
+   1022,
+   322,
+   42
+  ],
+  "preguntar": [
+   897,
+   1072,
+   157,
+   42
+  ],
+  "publicado": [
+   897,
+   1219,
+   92,
+   20
+  ]
+ }
+}

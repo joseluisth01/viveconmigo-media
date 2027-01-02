@@ -1,0 +1,10 @@
+{ "voice": "es-ES-AlvaroNeural", "rate": "+10%", "music": "loyalty-frea-love-train", "cover_ms": 13200,
+  "scenes": [
+    {"id": "hook", "vo": [{"t": "¿Escribes a un piso…", "pause": 0.05}, {"t": "y no saben nada de ti?"}]},
+    {"id": "web", "vo": [{"t": "En Vive Conmigo, entra en la ficha del piso y pulsa Solicitar la habitación."}]},
+    {"id": "form", "vo": [{"t": "Cuentas cuándo entrarías, cuánto tiempo te quedas y a qué te dedicas."}]},
+    {"id": "perfil", "vo": [{"t": "Y tu solicitud llega con tu perfil de convivencia y tu compatibilidad con el piso."}]},
+    {"id": "decide", "vo": [{"t": "Quien publica la revisa y acepta o rechaza.", "pause": 0.05}, {"t": "Sin pagos."}]},
+    {"id": "visita", "vo": [{"t": "¿Prefieres verlo antes?", "pause": 0.05}, {"t": "Solicita visita, propón horarios y te confirman uno."}]},
+    {"id": "cta", "vo": [{"t": "Confirma tu email y solicita en Vive Conmigo punto es.", "pause": 0.15}, {"t": "¿Qué contarías de ti en tu solicitud?"}]}
+  ] }
