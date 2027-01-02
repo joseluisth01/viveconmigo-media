@@ -1,0 +1,16 @@
+{
+ "kicker": "Universidad · mudanza",
+ "title": "Estudiar en *otra ciudad*",
+ "sub": "Alojamiento, trámites y adaptación: el plan para tu primer curso fuera de casa.",
+ "theme": "cream",
+ "svg": "<g stroke='#1F1B16' stroke-width='6' stroke-linejoin='round' stroke-linecap='round'><path d='M20 590 H620' fill='none'/><path d='M40 560 H600' fill='none' stroke-width='5' stroke-dasharray='30 18'/><path d='M120 240 H470 a60 60 0 0 1 60 60 V480 a30 30 0 0 1 -30 30 H120 a30 30 0 0 1 -30 -30 V270 a30 30 0 0 1 30 -30 Z' fill='#F3E3BF'/><rect x='130' y='280' width='90' height='80' rx='10' fill='#FAF7F2'/><rect x='250' y='280' width='90' height='80' rx='10' fill='#FAF7F2'/><rect x='370' y='280' width='110' height='80' rx='10' fill='#FAF7F2'/><path d='M90 410 H530' fill='none' stroke='#C75B3C' stroke-width='10'/><circle cx='170' cy='520' r='26' fill='#FAF7F2'/><circle cx='440' cy='520' r='26' fill='#FAF7F2'/><circle cx='505' cy='455' r='10' fill='#1F1B16' stroke='none'/><path d='M530 40 c-40 0 -64 30 -64 62 c0 44 64 100 64 100 s64 -56 64 -100 c0 -32 -24 -62 -64 -62 Z' fill='#C75B3C'/><circle cx='530' cy='102' r='22' fill='#FAF7F2'/><rect x='540' y='450' width='80' height='110' rx='12' fill='#E58A6D'/><path d='M560 450 V425 a10 10 0 0 1 10 -10 H590 a10 10 0 0 1 10 10 V450 M560 480 V530 M600 480 V530' fill='none'/></g>",
+ "cards": [
+  {
+   "x": -10,
+   "y": -40,
+   "t": "Primer mes",
+   "small": "«Padrón, médico y abono hechos»",
+   "pill": "Listo ✓"
+  }
+ ]
+}
